@@ -1,0 +1,26 @@
+{
+ "NutriCNN": {
+  "params_m": 1.88,
+  "ms_per_img": 0.23,
+  "train_minutes_seed0": 0.9,
+  "desc": "kendi CNN'imiz, s\u0131f\u0131rdan"
+ },
+ "ResNet50": {
+  "params_m": 23.52,
+  "ms_per_img": 0.4,
+  "train_minutes_seed0": 0.5,
+  "desc": "ImageNet, transfer"
+ },
+ "EfficientNetV2-S": {
+  "params_m": 20.18,
+  "ms_per_img": 1.07,
+  "train_minutes_seed0": 0.4,
+  "desc": "ImageNet, transfer"
+ },
+ "ViT-B/16": {
+  "params_m": 85.8,
+  "ms_per_img": 0.41,
+  "train_minutes_seed0": 0.3,
+  "desc": "ImageNet, transfer"
+ }
+}
