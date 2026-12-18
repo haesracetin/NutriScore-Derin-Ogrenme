@@ -1,0 +1,9 @@
+test,etiket,a,b,fark,ga95,p_tek
+H4: qwen sft - layoutlm sft,v2,91.1,98.6,7.59,"[+2.7, +13.0]",0.0037
+H4: qwen sft - layoutlm ours,v2,91.1,98.6,7.59,"[+2.7, +13.0]",0.0027
+H4: qwen sft - layoutlm off,v2,90.2,98.6,8.4,"[+3.3, +14.4]",0.0015
+H5: qwen sft - gemma sft,v2,90.7,98.6,7.99,"[+4.1, +12.5]",0.0002
+H4: qwen sft - layoutlm sft,v3,86.9,98.7,11.79,"[+5.9, +18.2]",0.0
+H4: qwen sft - layoutlm ours,v3,86.9,98.7,11.79,"[+6.2, +18.2]",0.0001
+H4: qwen sft - layoutlm off,v3,86.2,98.7,12.56,"[+6.7, +19.0]",0.0001
+H5: qwen sft - gemma sft,v3,90.0,98.7,8.72,"[+4.7, +12.9]",0.0
