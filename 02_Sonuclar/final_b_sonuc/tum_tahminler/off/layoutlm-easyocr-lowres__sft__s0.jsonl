@@ -1,0 +1,199 @@
+{"id": "test-0", "pred": {"energy_kcal_100g": 7235.0}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-1", "pred": {}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-2", "pred": {}, "json_ok": true, "n_ocr_words": 7}
+{"id": "test-3", "pred": {"energy_kj_100g": 2061.0}, "json_ok": true, "n_ocr_words": 32}
+{"id": "test-4", "pred": {"energy_kj_100g": 1454.0, "energy_kcal_100g": 296.0}, "json_ok": true, "n_ocr_words": 56}
+{"id": "test-5", "pred": {"energy_kj_100g": 1546.0, "energy_kcal_100g": 365.0, "fat_100g": 3.0, "saturated_fat_100g": 68.0, "carbohydrates_100g": 73.0, "sugars_100g": 1.19, "fiber_100g": 3.49, "proteins_100g": 8.59, "salt_100g": 0.01}, "json_ok": true, "n_ocr_words": 65}
+{"id": "test-6", "pred": {}, "json_ok": true, "n_ocr_words": 0}
+{"id": "test-7", "pred": {}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-8", "pred": {"serving_size": "(30g)", "energy_kj_100g": 1512.0, "energy_kcal_100g": 365.0, "fat_serving": 21.0, "saturated_fat_serving": 6.0, "carbohydrates_100g": 0.0, "carbohydrates_serving": 0.0, "sugars_100g": 50.0}, "json_ok": true, "n_ocr_words": 77}
+{"id": "test-9", "pred": {"proteins_100g": 0.5}, "json_ok": true, "n_ocr_words": 19}
+{"id": "test-10", "pred": {"energy_kcal_100g": 2.0, "fat_100g": 4.19, "saturated_fat_100g": 1.6, "carbohydrates_100g": 36.0, "sugars_100g": 20.0, "salt_100g": 0.129}, "json_ok": true, "n_ocr_words": 29}
+{"id": "test-11", "pred": {"energy_kj_100g": 1253.0, "fat_100g": 12.6, "saturated_fat_100g": 2.5, "proteins_100g": 6.69, "carbohydrates_100g": 39.7, "sugars_100g": 15.4, "salt_100g": 0.8}, "json_ok": true, "n_ocr_words": 27}
+{"id": "test-12", "pred": {}, "json_ok": true, "n_ocr_words": 13}
+{"id": "test-13", "pred": {"energy_kj_100g": 739.0, "fat_100g": 18.0}, "json_ok": true, "n_ocr_words": 64}
+{"id": "test-14", "pred": {"carbohydrates_serving": 109.0}, "json_ok": true, "n_ocr_words": 66}
+{"id": "test-15", "pred": {"serving_size": "250g", "energy_kj_100g": 274.0, "energy_kj_serving": 685.0, "energy_kcal_100g": 165.0, "energy_kcal_serving": 163.0, "fat_serving": 4.59, "fat_100g": 1.8, "saturated_fat_100g": 0.6, "saturated_fat_serving": 691.0, "carbohydrates_100g": 3.0, "carbohydrates_serving": 219.0, "sugars_100g": 3.79, "fiber_100g": 219.0, "fiber_serving": 5.3, "proteins_100g": 3.0, "proteins_serving": 602.0, "salt_serving": 0.189}, "json_ok": true, "n_ocr_words": 82}
+{"id": "test-16", "pred": {}, "json_ok": true, "n_ocr_words": 21}
+{"id": "test-17", "pred": {"energy_kj_100g": 1048.0, "energy_kcal_100g": 249.0}, "json_ok": true, "n_ocr_words": 23}
+{"id": "test-18", "pred": {"serving_size": "(150g):", "energy_kj_100g": 390.0, "energy_kj_serving": 585.0, "saturated_fat_100g": 1.89}, "json_ok": true, "n_ocr_words": 22}
+{"id": "test-19", "pred": {"energy_kcal_100g": 307.0, "energy_kj_100g": 1269.0, "fat_100g": 26.0, "saturated_fat_100g": 6.0, "carbohydrates_100g": 2.0, "sugars_100g": 9.0, "fiber_100g": 8.0, "proteins_100g": 3.79, "salt_100g": 149.0}, "json_ok": true, "n_ocr_words": 32}
+{"id": "test-20", "pred": {"fat_100g": 16.0, "saturated_fat_100g": 5.0, "carbohydrates_100g": 8.0, "fiber_100g": 8.0, "proteins_100g": 23.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-21", "pred": {"energy_kcal_serving": 156.0, "carbohydrates_100g": 1.0, "sugars_100g": 1.09, "proteins_100g": 2.04}, "json_ok": true, "n_ocr_words": 75}
+{"id": "test-22", "pred": {"energy_kj_100g": 1.0, "energy_kcal_100g": 215.0, "fat_100g": 10.0, "saturated_fat_100g": 3.8, "sugars_100g": 30.0, "salt_100g": 65.0}, "json_ok": true, "n_ocr_words": 29}
+{"id": "test-23", "pred": {"energy_kj_100g": 309.0, "fat_100g": 25.0, "fat_serving": 8.0, "sugars_100g": 4.89, "proteins_100g": 5.0}, "json_ok": true, "n_ocr_words": 39}
+{"id": "test-24", "pred": {"fat_100g": 44.29, "saturated_fat_100g": 5.0, "carbohydrates_100g": 686.0, "fiber_100g": 5.0, "proteins_100g": 5.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-25", "pred": {}, "json_ok": true, "n_ocr_words": 0}
+{"id": "test-26", "pred": {"carbohydrates_100g": 5.0, "sugars_100g": 5.0}, "json_ok": true, "n_ocr_words": 49}
+{"id": "test-27", "pred": {}, "json_ok": true, "n_ocr_words": 1}
+{"id": "test-28", "pred": {"carbohydrates_100g": 2.0, "sugars_100g": 680.0, "proteins_100g": 17.59, "salt_100g": 1.659}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-29", "pred": {}, "json_ok": true, "n_ocr_words": 27}
+{"id": "test-30", "pred": {"fat_100g": 1.0, "saturated_fat_100g": 13.59, "carbohydrates_100g": 61.0, "sugars_100g": 3.0, "proteins_100g": 2.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-31", "pred": {"carbohydrates_100g": 14.7, "salt_100g": 5.3}, "json_ok": true, "n_ocr_words": 12}
+{"id": "test-32", "pred": {"fat_100g": 451.0, "fiber_100g": 2.0, "proteins_100g": 2.0, "salt_100g": 2.0}, "json_ok": true, "n_ocr_words": 65}
+{"id": "test-33", "pred": {"serving_size": "12,54", "energy_kcal_100g": 201.0, "energy_kj_100g": 1680.0, "proteins_100g": 0.3, "salt_100g": 0.02}, "json_ok": true, "n_ocr_words": 57}
+{"id": "test-34", "pred": {}, "json_ok": true, "n_ocr_words": 45}
+{"id": "test-35", "pred": {"energy_kj_100g": 779.0, "energy_kcal_100g": 188.0, "fat_100g": 1.0, "saturated_fat_100g": 3.0, "carbohydrates_100g": 69.0, "sugars_100g": 4.69, "proteins_100g": 11.59, "salt_100g": 658.0}, "json_ok": true, "n_ocr_words": 33}
+{"id": "test-36", "pred": {"serving_size": "(289)", "fat_100g": 259.0, "energy_kj_serving": 602.0, "saturated_fat_serving": 1.69, "carbohydrates_100g": 539.0, "carbohydrates_serving": 59.0, "sugars_100g": 279.0, "fiber_100g": 690.0, "fiber_serving": 670.0, "proteins_100g": 509.0, "proteins_serving": 149.0, "salt_serving": 0.169, "salt_100g": 0.589}, "json_ok": true, "n_ocr_words": 51}
+{"id": "test-37", "pred": {"energy_kj_100g": 525.0, "energy_kcal_100g": 125.0, "fat_100g": 3.0, "saturated_fat_100g": 5.0, "carbohydrates_100g": 60.0, "sugars_100g": 3.0}, "json_ok": true, "n_ocr_words": 34}
+{"id": "test-38", "pred": {"energy_kj_100g": 3367.0, "energy_kcal_100g": 819.0, "fat_100g": 91.0, "saturated_fat_100g": 14.0, "carbohydrates_100g": 0.0, "sugars_100g": 3.0, "salt_100g": 60.0}, "json_ok": true, "n_ocr_words": 43}
+{"id": "test-39", "pred": {"energy_kj_100g": 310.0, "energy_kcal_100g": 74.0, "fat_100g": 4.1, "saturated_fat_100g": 0.3, "sugars_100g": 1.0, "salt_100g": 1.69}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-40", "pred": {"energy_kj_100g": 1803.0, "energy_kj_serving": 451.0, "energy_kcal_100g": 431.0, "energy_kcal_serving": 108.0, "fat_100g": 24.0, "fat_serving": 5.9, "saturated_fat_100g": 8.0, "saturated_fat_serving": 0.7, "carbohydrates_100g": 489.0, "sugars_100g": 27.0, "proteins_serving": 66.0, "proteins_100g": 5.0, "salt_100g": 0.53, "salt_serving": 0.13}, "json_ok": true, "n_ocr_words": 49}
+{"id": "test-41", "pred": {"salt_100g": 54.0}, "json_ok": true, "n_ocr_words": 42}
+{"id": "test-42", "pred": {"energy_kj_serving": 2005.0, "fat_serving": 8.0, "saturated_fat_serving": 2.0, "carbohydrates_serving": 21.89, "proteins_serving": 14.79, "salt_serving": 209.0}, "json_ok": true, "n_ocr_words": 49}
+{"id": "test-43", "pred": {"energy_kj_100g": 1840.87, "energy_kcal_100g": 440.4, "fat_100g": 18.93, "saturated_fat_100g": 2.52, "carbohydrates_100g": 61.07, "sugars_100g": 34.749, "proteins_100g": 6.369, "salt_100g": 0.19}, "json_ok": true, "n_ocr_words": 40}
+{"id": "test-44", "pred": {"energy_kj_100g": 115.0, "energy_kcal_100g": 27.0, "fat_100g": 8.0, "saturated_fat_100g": 8.0, "sugars_100g": 3.0, "proteins_100g": 8.0}, "json_ok": true, "n_ocr_words": 30}
+{"id": "test-45", "pred": {"serving_size": "300g", "energy_kj_serving": 1102.0, "saturated_fat_100g": 3.0, "carbohydrates_100g": 120.0, "fiber_100g": 8.0, "proteins_100g": 69.0, "salt_100g": 0.8}, "json_ok": true, "n_ocr_words": 103}
+{"id": "test-46", "pred": {}, "json_ok": true, "n_ocr_words": 7}
+{"id": "test-47", "pred": {"fat_100g": 15.0, "saturated_fat_100g": 9.0, "carbohydrates_100g": 50.0, "sugars_100g": 340.0, "fiber_100g": 2.0}, "json_ok": true, "n_ocr_words": 22}
+{"id": "test-48", "pred": {"energy_kcal_100g": 177.0, "energy_kj_100g": 739.0, "fat_100g": 2.0, "saturated_fat_100g": 3.0, "carbohydrates_100g": 129.0, "sugars_100g": 0.09, "proteins_100g": 2.0, "salt_100g": 2.0}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-49", "pred": {"fat_100g": 0.39, "saturated_fat_100g": 60.0, "carbohydrates_100g": 2.0, "sugars_100g": 3.0, "fiber_100g": 2.0, "proteins_100g": 3.0, "salt_100g": 692.0}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-50", "pred": {"energy_kcal_100g": 1.0, "energy_kj_100g": 4820.0, "carbohydrates_100g": 7.09, "sugars_100g": 3.0, "saturated_fat_100g": 1.0, "proteins_100g": 9.0, "salt_100g": 189.0}, "json_ok": true, "n_ocr_words": 51}
+{"id": "test-51", "pred": {"sugars_serving": 71.0}, "json_ok": true, "n_ocr_words": 47}
+{"id": "test-52", "pred": {}, "json_ok": true, "n_ocr_words": 4}
+{"id": "test-53", "pred": {"energy_kj_100g": 358.0, "energy_kcal_100g": 85.0, "fat_100g": 68.0, "saturated_fat_100g": 259.0, "carbohydrates_100g": 8.0, "sugars_100g": 6.39, "proteins_100g": 21.0, "salt_100g": 0.3}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-54", "pred": {"energy_kcal_100g": 373.0, "fat_100g": 59.0, "saturated_fat_100g": 3.0, "carbohydrates_100g": 11.0, "fiber_100g": 682.0, "proteins_100g": 18.0, "salt_100g": 8.0}, "json_ok": true, "n_ocr_words": 31}
+{"id": "test-55", "pred": {"energy_kj_100g": 21613.0, "energy_kcal_100g": 650.0, "saturated_fat_100g": 67.0, "carbohydrates_100g": 606.0, "sugars_100g": 0.59, "salt_100g": 0.019}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-56", "pred": {"energy_kcal_serving": 45.0, "proteins_serving": 2.0}, "json_ok": true, "n_ocr_words": 28}
+{"id": "test-57", "pred": {}, "json_ok": true, "n_ocr_words": 18}
+{"id": "test-58", "pred": {"salt_100g": 2.13, "energy_kcal_serving": 8.0, "fat_100g": 7.2, "saturated_fat_100g": 8.0}, "json_ok": true, "n_ocr_words": 55}
+{"id": "test-59", "pred": {"energy_kcal_100g": 190.0, "energy_kj_100g": 749.0, "fat_100g": 39.0, "carbohydrates_100g": 399.0, "sugars_100g": 6.0, "proteins_100g": 29.0}, "json_ok": true, "n_ocr_words": 28}
+{"id": "test-60", "pred": {"carbohydrates_100g": 5.0, "sugars_100g": 10.0, "proteins_100g": 8.0, "salt_100g": 0.01}, "json_ok": true, "n_ocr_words": 42}
+{"id": "test-61", "pred": {}, "json_ok": true, "n_ocr_words": 5}
+{"id": "test-62", "pred": {}, "json_ok": true, "n_ocr_words": 0}
+{"id": "test-63", "pred": {"sugars_100g": 0.5}, "json_ok": true, "n_ocr_words": 5}
+{"id": "test-64", "pred": {"energy_kj_100g": 441.0, "saturated_fat_100g": 0.29, "carbohydrates_100g": 15.3, "sugars_100g": 8.0, "fiber_100g": 5.39, "salt_100g": 8.0}, "json_ok": true, "n_ocr_words": 38}
+{"id": "test-65", "pred": {}, "json_ok": true, "n_ocr_words": 20}
+{"id": "test-66", "pred": {}, "json_ok": true, "n_ocr_words": 3}
+{"id": "test-67", "pred": {}, "json_ok": true, "n_ocr_words": 20}
+{"id": "test-68", "pred": {"energy_kj_100g": 1541.0, "energy_kcal_100g": 372.0, "fat_100g": 32.0, "saturated_fat_100g": 3.48, "sugars_100g": 0.0, "proteins_100g": 20.0, "salt_100g": 8.0}, "json_ok": true, "n_ocr_words": 33}
+{"id": "test-69", "pred": {"saturated_fat_serving": 0.59, "carbohydrates_serving": 7.49, "sugars_serving": 6.0, "proteins_serving": 619.0, "proteins_100g": 9.0, "salt_serving": 1.0}, "json_ok": true, "n_ocr_words": 50}
+{"id": "test-70", "pred": {"fat_100g": 8.9, "saturated_fat_100g": 6879.0, "carbohydrates_100g": 8.0, "proteins_100g": 8.0, "salt_100g": 0.82}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-71", "pred": {}, "json_ok": true, "n_ocr_words": 0}
+{"id": "test-72", "pred": {"saturated_fat_100g": 5.09, "carbohydrates_100g": 3.32, "sugars_100g": 0.96, "proteins_100g": 9.45, "salt_100g": 1.4}, "json_ok": true, "n_ocr_words": 52}
+{"id": "test-73", "pred": {"carbohydrates_100g": 682.0, "saturated_fat_100g": 3.2, "proteins_100g": 859.0}, "json_ok": true, "n_ocr_words": 21}
+{"id": "test-74", "pred": {"proteins_100g": 9.0, "salt_100g": 0.0}, "json_ok": true, "n_ocr_words": 19}
+{"id": "test-75", "pred": {"saturated_fat_100g": 3.3, "carbohydrates_100g": 8.0, "sugars_100g": 9.0}, "json_ok": true, "n_ocr_words": 56}
+{"id": "test-76", "pred": {"energy_kj_serving": 1699.0, "energy_kcal_serving": 160.0, "fat_serving": 3.68, "carbohydrates_100g": 48.0, "carbohydrates_serving": 19.0, "fiber_100g": 16.0, "proteins_100g": 3.0, "proteins_serving": 3.38, "salt_100g": 0.51, "salt_serving": 0.218}, "json_ok": true, "n_ocr_words": 55}
+{"id": "test-77", "pred": {}, "json_ok": true, "n_ocr_words": 47}
+{"id": "test-78", "pred": {"energy_kcal_100g": 254.0, "carbohydrates_100g": 9.0, "sugars_100g": 2.0, "proteins_100g": 62.0}, "json_ok": true, "n_ocr_words": 50}
+{"id": "test-79", "pred": {"energy_kj_100g": 287.0}, "json_ok": true, "n_ocr_words": 21}
+{"id": "test-80", "pred": {"fat_100g": 0.349, "saturated_fat_100g": 0.0949, "carbohydrates_100g": 16.79, "sugars_100g": 6980.0, "fiber_100g": 2.0, "salt_100g": 81.0}, "json_ok": true, "n_ocr_words": 31}
+{"id": "test-81", "pred": {"energy_kcal_serving": 140.0, "carbohydrates_serving": 1.0, "sodium_serving": 0.002}, "json_ok": true, "n_ocr_words": 27}
+{"id": "test-82", "pred": {"energy_kj_100g": 436.0, "energy_kcal_100g": 103.0, "energy_kj_serving": 872.0, "energy_kcal_serving": 206.0, "fat_100g": 5.0, "fat_serving": 4.8, "saturated_fat_100g": 69.0, "carbohydrates_100g": 17.0, "carbohydrates_serving": 34.0, "sugars_100g": 11.39, "sugars_serving": 6977.0, "proteins_100g": 3.2, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 43}
+{"id": "test-83", "pred": {"saturated_fat_100g": 3.0, "carbohydrates_100g": 9.0, "sugars_100g": 60.0, "salt_100g": 3.4}, "json_ok": true, "n_ocr_words": 22}
+{"id": "test-84", "pred": {}, "json_ok": true, "n_ocr_words": 8}
+{"id": "test-85", "pred": {"energy_kcal_100g": 9.0}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-86", "pred": {"serving_size": "10g)", "energy_kj_serving": 172.0, "energy_kj_100g": 1717.0, "energy_kcal_serving": 41.0, "energy_kcal_100g": 407.0, "fat_serving": 3.0, "fat_100g": 2.0, "saturated_fat_serving": 0.19, "saturated_fat_100g": 0.79, "carbohydrates_serving": 60.0, "carbohydrates_100g": 70.0, "sugars_serving": 0.59, "sugars_100g": 4.19, "fiber_100g": 729.0, "fiber_serving": 3.0, "proteins_100g": 2.0, "proteins_serving": 1.39, "salt_serving": 0.159, "salt_100g": 2.0}, "json_ok": true, "n_ocr_words": 53}
+{"id": "test-87", "pred": {"serving_size": "220g", "energy_kj_serving": 2078.0, "energy_kcal_serving": 493.0, "energy_kcal_100g": 224.0, "fat_100g": 5.0, "fat_serving": 2.0, "saturated_fat_serving": 5.0, "saturated_fat_100g": 5.0, "carbohydrates_100g": 33.0, "carbohydrates_serving": 7.39, "fiber_100g": 12.0, "proteins_serving": 22.0, "proteins_100g": 666.0, "salt_100g": 119.0, "salt_serving": 5.0}, "json_ok": true, "n_ocr_words": 79}
+{"id": "test-88", "pred": {"energy_kj_100g": 737.0}, "json_ok": true, "n_ocr_words": 21}
+{"id": "test-89", "pred": {"carbohydrates_100g": 0.59, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 68}
+{"id": "test-90", "pred": {}, "json_ok": true, "n_ocr_words": 43}
+{"id": "test-91", "pred": {"saturated_fat_100g": 3.0, "carbohydrates_100g": 48.0, "sugars_100g": 5.0, "proteins_100g": 4.3, "salt_100g": 0.65}, "json_ok": true, "n_ocr_words": 38}
+{"id": "test-92", "pred": {"carbohydrates_serving": 30.0}, "json_ok": true, "n_ocr_words": 64}
+{"id": "test-93", "pred": {"fat_100g": 13.0, "saturated_fat_100g": 8.0, "carbohydrates_100g": 8.0, "sugars_100g": 8.0, "proteins_100g": 2.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 19}
+{"id": "test-94", "pred": {"energy_kj_100g": 1204.0, "energy_kcal_100g": 292.0, "fat_100g": 309.0, "saturated_fat_100g": 189.0, "sugars_100g": 5.0, "proteins_100g": 55.0, "salt_100g": 680.0}, "json_ok": true, "n_ocr_words": 23}
+{"id": "test-95", "pred": {}, "json_ok": true, "n_ocr_words": 14}
+{"id": "test-96", "pred": {}, "json_ok": true, "n_ocr_words": 48}
+{"id": "test-97", "pred": {"energy_kj_100g": 1581.0, "energy_kcal_100g": 382.0, "saturated_fat_100g": 13.0, "fiber_100g": 9.0, "proteins_100g": 87.0, "salt_100g": 1.0}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-98", "pred": {"energy_kj_100g": 327.0, "energy_kcal_100g": 77.0, "fat_100g": 0.9, "saturated_fat_100g": 3.0, "carbohydrates_100g": 0.5, "sugars_100g": 3.0, "fiber_100g": 2059.0, "salt_100g": 29.0}, "json_ok": true, "n_ocr_words": 58}
+{"id": "test-99", "pred": {}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-100", "pred": {"energy_kj_serving": 238.0, "energy_kcal_serving": 56.0, "carbohydrates_100g": 85.0, "carbohydrates_serving": 1289.0, "sugars_100g": 99.0, "salt_serving": 0.4}, "json_ok": true, "n_ocr_words": 91}
+{"id": "test-101", "pred": {}, "json_ok": true, "n_ocr_words": 32}
+{"id": "test-102", "pred": {"energy_kj_100g": 2061.0, "fat_100g": 22.99, "saturated_fat_100g": 11.69, "carbohydrates_100g": 40.89, "proteins_100g": 5.19, "salt_100g": 0.85}, "json_ok": true, "n_ocr_words": 35}
+{"id": "test-103", "pred": {"fat_100g": 559.0, "saturated_fat_100g": 66.0, "sugars_100g": 5.0, "proteins_100g": 17.69, "salt_100g": 1.79}, "json_ok": true, "n_ocr_words": 39}
+{"id": "test-104", "pred": {}, "json_ok": true, "n_ocr_words": 21}
+{"id": "test-105", "pred": {}, "json_ok": true, "n_ocr_words": 81}
+{"id": "test-106", "pred": {"energy_kj_100g": 975.0, "energy_kcal_100g": 234.0, "fat_100g": 144.0, "saturated_fat_100g": 24.0, "fiber_100g": 9.0, "salt_100g": 26.0}, "json_ok": true, "n_ocr_words": 24}
+{"id": "test-107", "pred": {"energy_kj_100g": 3083.0, "energy_kcal_100g": 750.0, "fat_100g": 8.0, "saturated_fat_100g": 6.0, "sugars_100g": 0.5, "salt_100g": 0.59}, "json_ok": true, "n_ocr_words": 63}
+{"id": "test-108", "pred": {"energy_kj_100g": 385.0, "sugars_100g": 13.0, "salt_100g": 0.109}, "json_ok": true, "n_ocr_words": 65}
+{"id": "test-109", "pred": {"fat_100g": 409.0, "saturated_fat_100g": 6.09, "carbohydrates_100g": 109.0, "sugars_100g": 639.0, "fiber_100g": 199.0, "proteins_100g": 2.89, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 36}
+{"id": "test-110", "pred": {"fat_100g": 32.0, "saturated_fat_100g": 189.0, "carbohydrates_100g": 2.0}, "json_ok": true, "n_ocr_words": 23}
+{"id": "test-111", "pred": {}, "json_ok": true, "n_ocr_words": 53}
+{"id": "test-112", "pred": {"energy_kj_100g": 1690.0, "fat_100g": 39.0, "saturated_fat_100g": 15.0, "saturated_fat_serving": 5.9, "sugars_100g": 0.29, "carbohydrates_serving": 61.0, "fiber_100g": 0.59, "proteins_100g": 14.0, "proteins_serving": 3.0, "salt_serving": 0.464, "salt_100g": 1.2}, "json_ok": true, "n_ocr_words": 46}
+{"id": "test-113", "pred": {"proteins_100g": 18.0, "salt_100g": 0.0}, "json_ok": true, "n_ocr_words": 19}
+{"id": "test-114", "pred": {"energy_kj_100g": 7.0, "energy_kcal_100g": 280.0}, "json_ok": true, "n_ocr_words": 55}
+{"id": "test-115", "pred": {}, "json_ok": true, "n_ocr_words": 14}
+{"id": "test-116", "pred": {}, "json_ok": true, "n_ocr_words": 46}
+{"id": "test-117", "pred": {}, "json_ok": true, "n_ocr_words": 12}
+{"id": "test-118", "pred": {}, "json_ok": true, "n_ocr_words": 8}
+{"id": "test-119", "pred": {"energy_kj_100g": 7471.0, "energy_kcal_100g": 347.0}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-120", "pred": {}, "json_ok": true, "n_ocr_words": 3}
+{"id": "test-121", "pred": {}, "json_ok": true, "n_ocr_words": 29}
+{"id": "test-122", "pred": {"energy_kj_100g": 109.0, "energy_kj_serving": 272.0, "energy_kcal_100g": 26.0, "energy_kcal_serving": 64.0, "fat_100g": 3.0, "fat_serving": 3.0, "saturated_fat_100g": 60.0, "saturated_fat_serving": 0.1, "carbohydrates_100g": 5.0, "carbohydrates_serving": 2.0, "sugars_100g": 0.8, "sugars_serving": 3.0, "fiber_100g": 0.69, "fiber_serving": 1.49, "proteins_100g": 3.0, "proteins_serving": 671.0, "salt_100g": 6.0, "salt_serving": 2.0}, "json_ok": true, "n_ocr_words": 77}
+{"id": "test-123", "pred": {"energy_kj_serving": 509.0, "energy_kcal_100g": 315.0, "energy_kcal_serving": 157.0, "fat_100g": 27.29, "fat_serving": 13.69, "saturated_fat_serving": 4.29, "carbohydrates_100g": 0.89, "sugars_serving": 0.49, "sugars_100g": 0.59, "proteins_serving": 6.0, "proteins_100g": 5.0, "salt_100g": 2.349}, "json_ok": true, "n_ocr_words": 65}
+{"id": "test-124", "pred": {}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-125", "pred": {}, "json_ok": true, "n_ocr_words": 14}
+{"id": "test-126", "pred": {"carbohydrates_100g": 54.0, "sugars_100g": 47.0, "proteins_100g": 1.0}, "json_ok": true, "n_ocr_words": 16}
+{"id": "test-127", "pred": {}, "json_ok": true, "n_ocr_words": 9}
+{"id": "test-128", "pred": {"energy_kj_100g": 506.0, "energy_kcal_100g": 120.0, "energy_kcal_serving": 216.0, "fat_100g": 5.0, "fat_serving": 5.0, "saturated_fat_serving": 5.0, "carbohydrates_serving": 260.0, "carbohydrates_100g": 5.0, "sugars_serving": 259.0, "sugars_100g": 5.0, "proteins_serving": 5.0, "proteins_100g": 5.0, "salt_serving": 2.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 84}
+{"id": "test-129", "pred": {}, "json_ok": true, "n_ocr_words": 50}
+{"id": "test-130", "pred": {"energy_kj_100g": 388.0, "fat_100g": 5.0, "sugars_100g": 5.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 23}
+{"id": "test-131", "pred": {}, "json_ok": true, "n_ocr_words": 10}
+{"id": "test-132", "pred": {"proteins_100g": 6.0, "fat_100g": 8.0, "saturated_fat_100g": 2.0, "salt_100g": 60.0, "sodium_100g": 2.3}, "json_ok": true, "n_ocr_words": 28}
+{"id": "test-133", "pred": {"carbohydrates_100g": 6.0, "sugars_100g": 60.0, "proteins_100g": 36.0, "salt_100g": 2.0}, "json_ok": true, "n_ocr_words": 31}
+{"id": "test-134", "pred": {}, "json_ok": true, "n_ocr_words": 15}
+{"id": "test-135", "pred": {"serving_size": "(18,59)", "energy_kj_100g": 177.0, "energy_kcal_100g": 42.0, "energy_kcal_serving": 74.0, "fat_100g": 3.0, "fat_serving": 22.0, "saturated_fat_100g": 0.9, "carbohydrates_100g": 69.0, "carbohydrates_serving": 11.5, "sugars_100g": 5.0, "sugars_serving": 68.0, "proteins_100g": 3.0, "fiber_serving": 1.1, "proteins_serving": 2.0, "salt_100g": 0.11, "salt_serving": 0.2}, "json_ok": true, "n_ocr_words": 76}
+{"id": "test-136", "pred": {}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-137", "pred": {"energy_kj_100g": 1202.0, "energy_kj_serving": 7837.0, "energy_kcal_serving": 114.0, "fat_100g": 9.0, "fat_serving": 5.0, "saturated_fat_100g": 8.0, "saturated_fat_serving": 870.0, "carbohydrates_serving": 0.68, "carbohydrates_100g": 0.5, "sugars_serving": 40.58, "sugars_100g": 850.0, "fiber_100g": 40.5, "proteins_serving": 9.0, "proteins_100g": 218.0, "salt_serving": 1.7}, "json_ok": true, "n_ocr_words": 86}
+{"id": "test-138", "pred": {"energy_kcal_100g": 558.0, "energy_kcal_serving": 78.0}, "json_ok": true, "n_ocr_words": 76}
+{"id": "test-139", "pred": {"energy_kcal_serving": 53.0, "fat_serving": 8.0, "fiber_serving": 29.0, "sugars_serving": 19.0, "proteins_serving": 49.0}, "json_ok": true, "n_ocr_words": 59}
+{"id": "test-140", "pred": {"serving_size": "25g", "fat_serving": 129.0, "saturated_fat_serving": 5.0, "fat_100g": 669.0, "carbohydrates_serving": 687.0, "sugars_100g": 2.0, "sugars_serving": 5.0, "fiber_serving": 5.0, "fiber_100g": 9.89, "proteins_serving": 65.0, "proteins_100g": 269.0, "salt_serving": 0.139}, "json_ok": true, "n_ocr_words": 42}
+{"id": "test-141", "pred": {"serving_size": "200g", "energy_kj_100g": 604.0, "energy_kcal_100g": 143.0, "energy_kj_serving": 1208.0, "energy_kcal_serving": 286.0, "fat_100g": 2.9, "fat_serving": 3.0, "saturated_fat_100g": 5.0, "saturated_fat_serving": 3.0, "carbohydrates_100g": 25.0, "carbohydrates_serving": 50.0, "sugars_100g": 0.8, "sugars_serving": 16.0, "proteins_100g": 3.8, "salt_100g": 326.0, "salt_serving": 194.0}, "json_ok": true, "n_ocr_words": 60}
+{"id": "test-142", "pred": {"energy_kj_serving": 648.0, "energy_kj_100g": 7778.0, "fat_100g": 69.0, "fat_serving": 209.0, "saturated_fat_serving": 149.0, "carbohydrates_100g": 685.0, "carbohydrates_serving": 7489.0, "fiber_100g": 6.0, "proteins_serving": 379.0, "salt_100g": 5.0, "salt_serving": 8.0}, "json_ok": true, "n_ocr_words": 64}
+{"id": "test-143", "pred": {"energy_kj_100g": 961.0, "energy_kcal_100g": 232.0, "fat_100g": 79.29, "saturated_fat_100g": 719.0, "carbohydrates_100g": 8.85, "sugars_100g": 466.0, "salt_100g": 3.8}, "json_ok": true, "n_ocr_words": 32}
+{"id": "test-144", "pred": {"energy_kj_100g": 6.0, "energy_kcal_100g": 152.0, "fat_100g": 7.89, "saturated_fat_100g": 2.0, "carbohydrates_100g": 5.0}, "json_ok": true, "n_ocr_words": 12}
+{"id": "test-145", "pred": {"saturated_fat_100g": 0.58, "carbohydrates_100g": 40.52, "sugars_100g": 78.0}, "json_ok": true, "n_ocr_words": 55}
+{"id": "test-146", "pred": {"fat_100g": 8.0, "saturated_fat_100g": 2.0, "carbohydrates_100g": 2.0, "sugars_100g": 66.0, "proteins_100g": 8.0, "salt_100g": 0.1}, "json_ok": true, "n_ocr_words": 34}
+{"id": "test-147", "pred": {"energy_kj_100g": 109.0, "energy_kj_serving": 272.0, "energy_kcal_100g": 26.0, "energy_kcal_serving": 64.0, "fat_100g": 3.0, "fat_serving": 3.0, "saturated_fat_100g": 600.0, "saturated_fat_serving": 2.0, "carbohydrates_serving": 139.0, "carbohydrates_100g": 60.0, "sugars_100g": 3.0, "sugars_serving": 2.0, "fiber_100g": 690.0, "fiber_serving": 6.0, "proteins_100g": 0.59, "proteins_serving": 129.0, "salt_100g": 6.0, "salt_serving": 3.0}, "json_ok": true, "n_ocr_words": 60}
+{"id": "test-148", "pred": {"serving_size": "(87,5g)**", "energy_kj_100g": 1168.0, "energy_kj_serving": 1022.0, "energy_kcal_100g": 280.0, "energy_kcal_serving": 245.0, "fat_100g": 2.0, "fat_serving": 2.0, "saturated_fat_serving": 3.0, "carbohydrates_serving": 2.0, "sugars_100g": 60.0, "sugars_serving": 3.0, "proteins_100g": 677.0, "proteins_serving": 19.0, "salt_100g": 5.0, "salt_serving": 2.0}, "json_ok": true, "n_ocr_words": 59}
+{"id": "test-149", "pred": {"energy_kj_100g": 931.0}, "json_ok": true, "n_ocr_words": 47}
+{"id": "test-150", "pred": {"sugars_100g": 229.0, "fiber_100g": 8.0, "proteins_100g": 9.0, "proteins_serving": 3.0, "salt_serving": 78.0}, "json_ok": true, "n_ocr_words": 48}
+{"id": "test-151", "pred": {"energy_kj_100g": 218.0, "salt_100g": 3.49}, "json_ok": true, "n_ocr_words": 23}
+{"id": "test-152", "pred": {"fat_100g": 2.79, "saturated_fat_100g": 9.0, "carbohydrates_100g": 119.0, "sugars_100g": 59.0, "fiber_100g": 1.49, "proteins_100g": 689.0, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 30}
+{"id": "test-153", "pred": {"serving_size": "(30g),", "energy_kcal_serving": 140.0, "fat_serving": 69.0, "saturated_fat_serving": 59.0, "fiber_serving": 0.0, "sugars_serving": 17.0}, "json_ok": true, "n_ocr_words": 44}
+{"id": "test-154", "pred": {"energy_kj_100g": 365.0, "energy_kcal_100g": 87.0, "fat_100g": 2.7, "saturated_fat_100g": 5.0, "carbohydrates_100g": 12.0, "sugars_100g": 11.0, "proteins_100g": 5.0, "salt_100g": 0.1}, "json_ok": true, "n_ocr_words": 22}
+{"id": "test-155", "pred": {"energy_kcal_100g": 44087104.0, "saturated_fat_100g": 5.0, "proteins_100g": 5.0, "fiber_100g": 2.0}, "json_ok": true, "n_ocr_words": 47}
+{"id": "test-156", "pred": {"energy_kj_100g": 274.0, "fat_100g": 0.89, "carbohydrates_100g": 9.99, "sugars_100g": 229.0, "fiber_100g": 3.59, "proteins_100g": 2.8}, "json_ok": true, "n_ocr_words": 38}
+{"id": "test-157", "pred": {"energy_kcal_100g": 27.0}, "json_ok": true, "n_ocr_words": 32}
+{"id": "test-158", "pred": {}, "json_ok": true, "n_ocr_words": 18}
+{"id": "test-159", "pred": {"sugars_100g": 32.0}, "json_ok": true, "n_ocr_words": 27}
+{"id": "test-160", "pred": {"fat_100g": 5.0, "saturated_fat_100g": 5.0, "carbohydrates_100g": 69.0, "sugars_100g": 5.0, "proteins_100g": 69.0}, "json_ok": true, "n_ocr_words": 38}
+{"id": "test-161", "pred": {"salt_100g": 0.03}, "json_ok": true, "n_ocr_words": 76}
+{"id": "test-162", "pred": {"energy_kj_100g": 1009.0, "fat_100g": 6.29, "saturated_fat_100g": 189.0, "carbohydrates_100g": 53.0, "sugars_100g": 650.0, "salt_100g": 989.0}, "json_ok": true, "n_ocr_words": 30}
+{"id": "test-163", "pred": {"fat_100g": 0.19, "carbohydrates_100g": 10.79, "sugars_100g": 10.79, "salt_100g": 0.39, "proteins_100g": 6.0}, "json_ok": true, "n_ocr_words": 37}
+{"id": "test-164", "pred": {"carbohydrates_serving": 8.0}, "json_ok": true, "n_ocr_words": 45}
+{"id": "test-165", "pred": {"carbohydrates_100g": 69.0, "sugars_100g": 9.0}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-166", "pred": {"serving_size": "10Oml", "energy_kj_100g": 27.0, "energy_kj_serving": 68.0, "fat_100g": 92.0, "fat_serving": 8.0, "carbohydrates_serving": 888.0}, "json_ok": true, "n_ocr_words": 39}
+{"id": "test-167", "pred": {"fat_100g": 32.79, "saturated_fat_serving": 3.89, "carbohydrates_100g": 68.0, "carbohydrates_serving": 11.59, "fiber_100g": 5.0, "fiber_serving": 5.0, "proteins_100g": 9.0}, "json_ok": true, "n_ocr_words": 64}
+{"id": "test-168", "pred": {"serving_size": "(45g)"}, "json_ok": true, "n_ocr_words": 28}
+{"id": "test-169", "pred": {"energy_kj_serving": 239.0, "sugars_100g": 689.0, "proteins_100g": 0.59, "salt_serving": 0.149}, "json_ok": true, "n_ocr_words": 39}
+{"id": "test-170", "pred": {"energy_kj_100g": 1765.0, "energy_kcal_100g": 84.0, "fat_100g": 20.49, "fat_serving": 399.0, "saturated_fat_100g": 10.39, "saturated_fat_serving": 21.0, "carbohydrates_100g": 35.99, "sugars_100g": 23.99, "fiber_100g": 12.99, "proteins_100g": 17.49, "proteins_serving": 3.69, "salt_100g": 0.459, "salt_serving": 0.109}, "json_ok": true, "n_ocr_words": 79}
+{"id": "test-171", "pred": {"carbohydrates_100g": 899.0, "sugars_100g": 40.0, "proteins_100g": 856.0, "salt_100g": 2.0}, "json_ok": true, "n_ocr_words": 19}
+{"id": "test-172", "pred": {"energy_kj_100g": 10881.0, "fat_100g": 18.0}, "json_ok": true, "n_ocr_words": 80}
+{"id": "test-173", "pred": {}, "json_ok": true, "n_ocr_words": 14}
+{"id": "test-174", "pred": {}, "json_ok": true, "n_ocr_words": 38}
+{"id": "test-175", "pred": {"energy_kj_100g": 644.0, "energy_kcal_100g": 154.0, "fat_100g": 939.0, "sugars_100g": 39.0, "fiber_100g": 8.0, "proteins_100g": 16.79, "salt_100g": 5.0}, "json_ok": true, "n_ocr_words": 19}
+{"id": "test-176", "pred": {"fat_serving": 0.0, "carbohydrates_serving": 5.0, "sugars_serving": 9.0, "proteins_serving": 2.0}, "json_ok": true, "n_ocr_words": 40}
+{"id": "test-177", "pred": {"energy_kcal_serving": 120.0}, "json_ok": true, "n_ocr_words": 22}
+{"id": "test-178", "pred": {"energy_kj_100g": 27107.0, "energy_kcal_100g": 657.0, "fat_100g": 5001.0, "carbohydrates_100g": 78.0, "sugars_100g": 9.0, "fiber_100g": 108.0, "proteins_100g": 9.0, "salt_100g": 0.18, "salt_serving": 0.58}, "json_ok": true, "n_ocr_words": 88}
+{"id": "test-179", "pred": {"energy_kcal_100g": 136.0, "sugars_100g": 35.0, "proteins_100g": 129.0, "proteins_serving": 189.0, "salt_100g": 0.109, "salt_serving": 0.0}, "json_ok": true, "n_ocr_words": 76}
+{"id": "test-180", "pred": {"fat_100g": 3.0, "carbohydrates_100g": 6.09, "sugars_100g": 3.0, "fiber_100g": 3.0, "proteins_100g": 219.0, "salt_100g": 0.509}, "json_ok": true, "n_ocr_words": 31}
+{"id": "test-181", "pred": {"carbohydrates_100g": 2.0, "sugars_100g": 3.0, "fiber_100g": 18.0}, "json_ok": true, "n_ocr_words": 99}
+{"id": "test-182", "pred": {}, "json_ok": true, "n_ocr_words": 26}
+{"id": "test-183", "pred": {"salt_100g": 0.78}, "json_ok": true, "n_ocr_words": 41}
+{"id": "test-184", "pred": {"carbohydrates_100g": 379.0}, "json_ok": true, "n_ocr_words": 46}
+{"id": "test-185", "pred": {"energy_kj_serving": 258.0, "energy_kcal_serving": 0.0, "energy_kj_100g": 703.0, "energy_kcal_100g": 0.0, "fat_serving": 2059.0, "fat_100g": 59.0, "saturated_fat_serving": 0.19, "saturated_fat_100g": 0.19, "carbohydrates_100g": 489.0, "sugars_serving": 1.19, "sugars_100g": 59.0, "fiber_100g": 59.0, "fiber_serving": 5.0, "proteins_100g": 89.0, "salt_serving": 691.0, "salt_100g": 0.669}, "json_ok": true, "n_ocr_words": 57}
+{"id": "test-186", "pred": {"energy_kcal_100g": 423.0, "energy_kcal_serving": 97.0, "fat_serving": 44.0, "carbohydrates_serving": 19.0}, "json_ok": true, "n_ocr_words": 50}
+{"id": "test-187", "pred": {"salt_100g": 900.0, "sodium_100g": 0.03, "sodium_serving": 0.8}, "json_ok": true, "n_ocr_words": 29}
+{"id": "test-188", "pred": {"energy_kj_100g": 1.0, "energy_kcal_100g": 227.0, "fat_100g": 299.0, "carbohydrates_100g": 29.0, "sugars_100g": 0.49, "salt_100g": 1.69}, "json_ok": true, "n_ocr_words": 25}
+{"id": "test-189", "pred": {"fat_100g": 0.0, "sugars_100g": 56.0, "proteins_100g": 0.68}, "json_ok": true, "n_ocr_words": 47}
+{"id": "test-190", "pred": {"energy_kcal_100g": 480.0, "fat_100g": 2.0, "carbohydrates_100g": 16.09}, "json_ok": true, "n_ocr_words": 70}
+{"id": "test-191", "pred": {"energy_kcal_100g": 204.0, "fat_100g": 8.69, "saturated_fat_100g": 5.0, "fiber_100g": 5.0, "proteins_100g": 9.29, "salt_100g": 60.0}, "json_ok": true, "n_ocr_words": 47}
+{"id": "test-192", "pred": {"carbohydrates_serving": 3.0, "sugars_serving": 0.59, "fiber_serving": 3.0, "proteins_100g": 149.0, "proteins_serving": 499.0}, "json_ok": true, "n_ocr_words": 87}
+{"id": "test-193", "pred": {}, "json_ok": true, "n_ocr_words": 7}
+{"id": "test-194", "pred": {"energy_kj_100g": 1458.0, "energy_kcal_100g": 344.0, "fat_100g": 2.09, "saturated_fat_100g": 3.0, "carbohydrates_100g": 89.0, "sugars_100g": 8.0, "fiber_100g": 32.0, "salt_100g": 0.03}, "json_ok": true, "n_ocr_words": 48}
+{"id": "test-195", "pred": {}, "json_ok": true, "n_ocr_words": 4}
+{"id": "test-196", "pred": {}, "json_ok": true, "n_ocr_words": 48}
+{"id": "test-197", "pred": {}, "json_ok": true, "n_ocr_words": 4}
+{"id": "test-198", "pred": {}, "json_ok": true, "n_ocr_words": 26}
