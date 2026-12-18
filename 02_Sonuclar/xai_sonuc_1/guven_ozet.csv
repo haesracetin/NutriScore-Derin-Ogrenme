@@ -1,0 +1,5 @@
+model,kosul,alan_sayisi,alan_hata,alan_AUROC,ogretmen_zorlamasi_tutarliligi,urun,harf_hatasi,AUROC_guven,AUROC_esik,fark_GA95,risk_guven_%10_isaretle_yakalanan_hata,risk_guven_kalanin_dogrulugu,risk_esik_%10_isaretle_yakalanan_hata,risk_esik_kalanin_dogrulugu
+qwen,bozuk,2136,368,0.876,0.993,123,14,0.976,0.986,"[-0.012, +0.033]",9/14,95.5,10/14,96.4
+qwen,normal,2164,127,0.733,0.999,123,1,1.0,0.975,"[-0.057, +0.000]",1/1,100.0,1/1,100.0
+gemma,bozuk,2085,283,0.84,0.997,119,13,0.824,0.926,"[-0.023, +0.250]",6/13,93.5,7/13,94.4
+gemma,normal,2090,215,0.81,0.995,119,9,0.82,0.968,"[+0.017, +0.319]",4/9,95.3,6/9,97.2
