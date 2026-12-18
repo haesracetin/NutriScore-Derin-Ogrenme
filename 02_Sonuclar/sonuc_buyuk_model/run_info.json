@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-sol",
+ "reasoning": "low",
+ "interface": "OpenAI Batch API (/v1/responses)",
+ "date": "Sun Oct 25 15:33:31 2026",
+ "batches": {
+  "1": {
+   "batch_id": "batch_6addf57fe804819089099b8e0bbea0e0",
+   "file_id": "file-7dzGGC9iU289tTPwHtn52K",
+   "n": 180,
+   "model": "gpt-6.1-sol",
+   "reasoning": "low",
+   "time": "Sun Oct 25 15:26:37 2026"
+  },
+  "2": {
+   "batch_id": "batch_6addf59358948190835c3a64f2e5b042",
+   "file_id": "file-7fLH6x4gpzMU89TByHSG97",
+   "n": 181,
+   "model": "gpt-6.1-sol",
+   "reasoning": "low",
+   "time": "Sun Oct 25 15:26:56 2026"
+  },
+  "3": {
+   "batch_id": "batch_6addf5a9cbf4819081e5714014e1a754",
+   "file_id": "file-DvAdZ2fEW9LCEskK382Qn9",
+   "n": 180,
+   "model": "gpt-6.1-sol",
+   "reasoning": "low",
+   "time": "Sun Oct 25 15:27:19 2026"
+  },
+  "4": {
+   "batch_id": "batch_6addf5bc76248190ba0a2f9efff5fa59",
+   "file_id": "file-1kEuxZ6NmLG4X46nu5zadM",
+   "n": 181,
+   "model": "gpt-6.1-sol",
+   "reasoning": "low",
+   "time": "Sun Oct 25 15:27:37 2026"
+  },
+  "5": {
+   "batch_id": "batch_6addf5d17d408190bf9b45e8a23623a5",
+   "file_id": "file-YRgPHNtngmcSWSWkek3rPe",
+   "n": 180,
+   "model": "gpt-6.1-sol",
+   "reasoning": "low",
+   "time": "Sun Oct 25 15:27:59 2026"
+  }
+ },
+ "parts": {
+  "1": {
+   "n": 180,
+   "sonuc": 180,
+   "json_ok": 180
+  },
+  "2": {
+   "n": 181,
+   "sonuc": 181,
+   "json_ok": 181
+  },
+  "3": {
+   "n": 180,
+   "sonuc": 180,
+   "json_ok": 180
+  },
+  "4": {
+   "n": 181,
+   "sonuc": 181,
+   "json_ok": 181
+  },
+  "5": {
+   "n": 180,
+   "sonuc": 180,
+   "json_ok": 180
+  }
+ },
+ "tokens_in": 991818,
+ "tokens_out": 143030,
+ "cost_usd_estimate": 1.707
+}
