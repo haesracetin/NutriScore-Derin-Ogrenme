@@ -1,0 +1,42 @@
+{
+  "tarih": "Sun Oct 25 14:34:44 2026",
+  "model": "Qwen/Qwen3.5-2B",
+  "tohumlar": [
+    0,
+    1,
+    2
+  ],
+  "egitim": "SFT ile birebir aynı (LoRA r16, 1 epoch, LR 2e-4) + yalnız eğitimde veri artırma",
+  "artirma": {
+    "P_ROT90": 0.25,
+    "P_SMALL_ROT": 0.5,
+    "MAX_DEG": 12,
+    "P_PERSP": 0.4,
+    "PERSP": 0.18,
+    "P_BLUR": 0.3,
+    "BLUR": [
+      0.4,
+      1.4
+    ],
+    "P_COLOR": 0.5,
+    "COLOR": 0.3,
+    "P_JPEG": 0.4,
+    "JPEG_Q": [
+      40,
+      90
+    ],
+    "P_DOWN": 0.3,
+    "DOWN_SIDE": [
+      600,
+      1000
+    ]
+  },
+  "H6": "Veri artırmalı SFT (aug), Türkçe sette harf doğruluğunu standart SFT'ye göre artırır. Test: Türkçe set v5 karar örnekleri (576), ürün başına tohum ortalamalı doğruluk farkı, tek yönlü işaret-çevirme testi (20.000 permütasyon), alfa = 0,05; %95 bootstrap GA raporlanır. Karşılaştırma: aynı notebook'ta (A1) v5'in tamamı için tamamlanan qwen SFT tohum 0–2 Türkçe tahminleri.",
+  "ikincil": [
+    "OFF bozuk foto (512 px + JPEG 50) harf doğruluğu: aug - SFT (tek yönlü)",
+    "OFF temiz test harf doğruluğu: aug - SFT (iki yönlü; düşüş olup olmadığı)",
+    "Türkçe alan doğruluğu, hata türleri (satır kayması = 'other'), etiket tuzaklı alt küme",
+    "v3 test etiketleri kullanılır"
+  ],
+  "not_": "Test bozulması (512 px, JPEG 50) eğitim artırmasıyla aynı aileden olduğu için OFF-bozuk sonucu birincil değildir; birincil sonuç Türkçe settir."
+}
