@@ -1,0 +1,41 @@
+model,mode,subset,n,grade_acc
+gemma,ours,düz metin,20,0.95
+gemma,ours,eşiğe uzak,94,0.8777
+gemma,ours,eşiğe yakın,29,0.9655
+gemma,ours,tümü,123,0.8984
+gemma,sft,düz metin,20,0.95
+gemma,sft,eşiğe uzak,94,0.8617
+gemma,sft,eşiğe yakın,29,0.9483
+gemma,sft,tümü,123,0.8821
+gemma,zeroshot,düz metin,20,0.75
+gemma,zeroshot,eşiğe uzak,94,0.6489
+gemma,zeroshot,eşiğe yakın,29,0.6552
+gemma,zeroshot,tümü,123,0.6504
+layoutlm,off,düz metin,20,1.0
+layoutlm,off,eşiğe uzak,94,0.9149
+layoutlm,off,eşiğe yakın,29,1.0
+layoutlm,off,tümü,123,0.935
+layoutlm,ours,düz metin,20,0.9
+layoutlm,ours,eşiğe uzak,94,0.9468
+layoutlm,ours,eşiğe yakın,29,0.9655
+layoutlm,ours,tümü,123,0.9512
+layoutlm,sft,düz metin,20,0.95
+layoutlm,sft,eşiğe uzak,94,0.9362
+layoutlm,sft,eşiğe yakın,29,1.0
+layoutlm,sft,tümü,123,0.9512
+qwen,fixed,düz metin,20,1.0
+qwen,fixed,eşiğe uzak,94,0.9574
+qwen,fixed,eşiğe yakın,29,0.931
+qwen,fixed,tümü,123,0.9512
+qwen,ours,düz metin,20,1.0
+qwen,ours,eşiğe uzak,94,0.9468
+qwen,ours,eşiğe yakın,29,0.931
+qwen,ours,tümü,123,0.9431
+qwen,sft,düz metin,20,1.0
+qwen,sft,eşiğe uzak,94,0.9468
+qwen,sft,eşiğe yakın,29,0.931
+qwen,sft,tümü,123,0.9431
+qwen,zeroshot,düz metin,20,0.85
+qwen,zeroshot,eşiğe uzak,94,0.7979
+qwen,zeroshot,eşiğe yakın,29,0.8966
+qwen,zeroshot,tümü,123,0.8211
