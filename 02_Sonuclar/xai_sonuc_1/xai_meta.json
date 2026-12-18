@@ -1,0 +1,45 @@
+{
+  "xai": {
+    "MODELS": [
+      [
+        "qwen",
+        "sft",
+        0
+      ],
+      [
+        "gemma",
+        "sft",
+        0
+      ]
+    ],
+    "GRID": 10,
+    "FWD_BATCH": 16,
+    "N_FIG": 8,
+    "BOX_PAD": 0.006,
+    "FLAG_RATE": 0.1
+  },
+  "models": [
+    [
+      "qwen",
+      "sft",
+      0
+    ],
+    [
+      "gemma",
+      "sft",
+      0
+    ]
+  ],
+  "bundle_version": 2,
+  "env": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.1",
+    "peft": "0.21.2",
+    "datasets": "5.1.0",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "gpu_mem_gb": 42.4
+  },
+  "box_scale": "norm1000",
+  "tarih": "Sat Oct 17 17:25:56 2026"
+}
