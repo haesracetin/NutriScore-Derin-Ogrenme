@@ -1,0 +1,166 @@
+{
+  "env": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.1",
+    "peft": "0.21.2",
+    "datasets": "5.1.0",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "gpu_mem_gb": 42.4
+  },
+  "cfg": {
+    "QWEN_ID": "Qwen/Qwen3.5-2B",
+    "GEMMA_ID": "google/gemma-4-E2B-it",
+    "QWEN_SMALL_ID": "Qwen/Qwen3.5-0.8B",
+    "LAYOUTLM_OFF_ID": "openfoodfacts/nutrition-extractor",
+    "LAYOUTLM_BASE_ID": "microsoft/layoutlmv3-large",
+    "MAX_SIDE": 1024,
+    "MAX_NEW_TOKENS": 320,
+    "LAMBDA": 3.0,
+    "LORA_R": 16,
+    "LORA_ALPHA": 32,
+    "LORA_DROPOUT": 0.05,
+    "BATCH": 4,
+    "EFFECTIVE_BATCH": 8,
+    "EPOCHS": 1,
+    "LR": 0.0002,
+    "WARMUP_RATIO": 0.03,
+    "MAX_GRAD_NORM": 1.0,
+    "GEN_BATCH": 8,
+    "NUM_WORKERS": 4,
+    "LM_BATCH": 8,
+    "LAYOUTLM_EPOCHS": 5,
+    "LAYOUTLM_LR": 3e-05,
+    "SAVE_LAYOUTLM_WEIGHTS": false,
+    "VAL_PRED_N": 0,
+    "COPY_TO_DRIVE": false,
+    "TRAIN_SUBSET": null,
+    "TEST_SUBSET": null
+  },
+  "plan": [
+    [
+      "qwen",
+      "zeroshot",
+      0
+    ],
+    [
+      "qwen",
+      "sft",
+      0
+    ],
+    [
+      "qwen",
+      "ours",
+      0
+    ],
+    [
+      "gemma",
+      "zeroshot",
+      0
+    ],
+    [
+      "gemma",
+      "sft",
+      0
+    ],
+    [
+      "gemma",
+      "ours",
+      0
+    ],
+    [
+      "gemma",
+      "os2",
+      0
+    ],
+    [
+      "qwen08",
+      "zeroshot",
+      0
+    ],
+    [
+      "qwen08",
+      "sft",
+      0
+    ],
+    [
+      "qwen08",
+      "ours",
+      0
+    ],
+    [
+      "qwen08",
+      "os2",
+      0
+    ],
+    [
+      "qwen",
+      "sft",
+      1
+    ],
+    [
+      "qwen",
+      "ours",
+      1
+    ],
+    [
+      "gemma",
+      "sft",
+      1
+    ],
+    [
+      "gemma",
+      "ours",
+      1
+    ],
+    [
+      "gemma",
+      "os2",
+      1
+    ],
+    [
+      "qwen08",
+      "sft",
+      1
+    ],
+    [
+      "qwen08",
+      "ours",
+      1
+    ],
+    [
+      "qwen08",
+      "os2",
+      1
+    ],
+    [
+      "qwen",
+      "sft",
+      2
+    ],
+    [
+      "qwen",
+      "ours",
+      2
+    ],
+    [
+      "qwen08",
+      "sft",
+      2
+    ],
+    [
+      "qwen08",
+      "ours",
+      2
+    ],
+    [
+      "qwen08",
+      "os2",
+      2
+    ]
+  ],
+  "h1v2": "os2",
+  "turkce_set": 4,
+  "bundle_version": 2,
+  "tarih": "Sun Oct 18 15:48:24 2026"
+}

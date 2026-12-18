@@ -1,0 +1,8 @@
+,qwen,gemma,qwen08
+other,244,539,323
+missing,43,23,51
+unit_div1000,19,22,36
+hallucinated,18,25,33
+decimal_x10,11,7,18
+decimal_div10,9,7,10
+unit_x1000,0,1,0

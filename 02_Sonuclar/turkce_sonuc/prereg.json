@@ -1,0 +1,29 @@
+{
+  "tarih": "Sun Oct 18 12:01:39 2026",
+  "turkce_set_surumu": 4,
+  "n_urun": 191,
+  "n_karar": 164,
+  "modeller": [
+    "qwen",
+    "gemma",
+    "qwen08"
+  ],
+  "kosullar": [
+    "zeroshot",
+    "sft",
+    "ours",
+    "h1v2 seçilen varyant (varsa)"
+  ],
+  "tohumlar": "Drive'da adaptörü bulunan tüm tohumlar; ana karşılaştırmada tohum ortalaması",
+  "birincil_metrik": "karar örneklerinde harf doğruluğu (decision=True)",
+  "ikincil": [
+    "alan doğruluğu (yalnız _100g alanları, tüm ürünler)",
+    "harf mesafesi",
+    "hata türleri",
+    "etiket tuzaklı/temiz ayrımı",
+    "fotoğrafçıya göre",
+    "tekil ürün duyarlılığı (aynı ürünün ikinci fotoğrafı çıkarılarak)"
+  ],
+  "H3": "H3a: İnce ayar (SFT) Türkçe fotoğraflarda sıfır atıştan daha iyi harf doğruluğu verir (model başına eşleştirilmiş kesin McNemar, tek yönlü; Holm düzeltmesi, 3 model). H3b: SFT'nin Türkçe set ile OFF testi arasındaki harf doğruluğu düşüşü 10 puandan azdır (iki örneklem bootstrap %95 GA'nın alt sınırı -10'dan büyük). H3 = H3a ve H3b birlikte.",
+  "H1_turkce": "Keşifsel: ours ve h1v2 varyantı vs SFT (eşleştirilmiş, tohum ortalamalı işaret-çevirme testi)."
+}
