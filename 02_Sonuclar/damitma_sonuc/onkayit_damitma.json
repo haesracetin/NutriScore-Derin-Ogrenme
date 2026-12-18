@@ -1,0 +1,18 @@
+{
+  "tarih": "Sun Oct 25 17:17:15 2026",
+  "ogrenci": "Qwen/Qwen3.5-2B",
+  "ogretmen": "gpt-6.1-sol (OpenAI Batch, sıfır atış, aynı prompt)",
+  "tohumlar": [
+    0,
+    1,
+    2
+  ],
+  "egitim": "SFT ile aynı ayarlar (LoRA r16, 1 epoch, LR 2e-4); eğitim verisi = OFF eğitim (2595) + öğretmen etiketli yeni Türkçe fotoğraflar (475)",
+  "H7": "Damıtılmış SFT, bağımsız doğrulanmış Türkçe v4 setinde (191 ürün, 164 karar örneği) harf doğruluğunu standart SFT'ye göre artırır. Ürün başına tohum ortalamalı fark, tek yönlü işaret-çevirme testi (20.000 permütasyon), alfa 0,05; %95 bootstrap GA.",
+  "ikincil": [
+    "OFF temiz test: damıtma - SFT (iki yönlü; düşüş var mı)",
+    "Türkçe v4 alan doğruluğu ve hata türleri",
+    "öğretmenin (GPT) v4'teki doğruluğuyla kıyas"
+  ],
+  "sizinti_onlemi": "v4 ürünleriyle aynı ürün (same_product_as) olan yeni fotoğraflar eğitimden çıkarıldı; v4 fotoğraflarının hiçbiri eğitimde yok."
+}
