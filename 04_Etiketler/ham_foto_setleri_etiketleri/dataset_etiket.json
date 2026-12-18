@@ -1,0 +1,5214 @@
+[
+    {
+        "urun_id": "akcaova_labne",
+        "urun_adi": "Akçaova Labne",
+        "kaynak_dosya": "akcaova_labne_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 790,
+                "kcal": 189,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 17.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 11.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "anadolu_mutfagi_basmati_pirinc",
+        "urun_adi": "Anadolu Mutfağı Basmati Pirinç",
+        "kaynak_dosya": "anadolu_mutfagi_basmati_pirinc_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1410,
+                "kcal": 337,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 75.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.11,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "barilla_makarna",
+        "urun_adi": "Barilla Makarna",
+        "kaynak_dosya": "barilla_makarna_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1521,
+                "kcal": 359,
+                "baz": "100 g pişmemiş makarna"
+            },
+            "yag": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "doymus_yag": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "karbonhidrat": {
+                "deger": 71.2,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "sekerler": {
+                "deger": 3.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "lif": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "protein": {
+                "deger": 12.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "birsah_sut",
+        "urun_adi": "Birşah Süt",
+        "kaynak_dosya": "birsah_sut_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 179,
+                "kcal": 43,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 4.4,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 4.4,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "porsiyon": {
+            "miktar": 250,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 448,
+                    "kcal": 108
+                },
+                "yag_g": 3.8,
+                "doymus_yag_g": 2.8,
+                "karbonhidrat_g": 11.0,
+                "sekerler_g": 11.0,
+                "protein_g": 7.5,
+                "tuz_g": 0.0
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "birye_sutlu_mahlepli_kurabiye",
+        "urun_adi": "Birye Sütlü Mahlepli Kurabiye",
+        "kaynak_dosya": "birye_sutlu_mahlepli_kurabiye_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "deger": 564,
+                "birim": null,
+                "baz": "100 g",
+                "not": "Etikette kJ veya kcal ayrımı görünmüyor"
+            },
+            "yag": {
+                "deger": 37.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 18.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 49.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 5.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 2.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Enerji birimi kontrol edilmeli"
+    },
+    {
+        "urun_id": "birye_yagli_gevrek",
+        "urun_adi": "Birye Yağlı Gevrek",
+        "kaynak_dosya": "birye_yagli_gevrek_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2273,
+                "kcal": 509,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 29.05,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 12.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 50.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 5.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 8.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "biscolata_mood",
+        "urun_adi": "Biscolata Mood",
+        "kaynak_dosya": "biscolata_mood_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2143,
+                "kcal": 512,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 26,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 16,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 62,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 38,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.67,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 40,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 857,
+                    "kcal": 205
+                },
+                "yag_g": 10,
+                "doymus_yag_g": 6,
+                "trans_yag_g": 0.0,
+                "karbonhidrat_g": 25,
+                "sekerler_g": 15,
+                "lif_g": 0.9,
+                "protein_g": 2.9,
+                "tuz_g": 0.27
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "biscolata_stix",
+        "urun_adi": "Biscolata Stix",
+        "kaynak_dosya": "biscolata_stix_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2216,
+                "kcal": 556,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 34.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 20.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 52.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 27.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 8.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 40,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 926,
+                    "kcal": 223
+                },
+                "yag_g": 13.6,
+                "doymus_yag_g": 8.3,
+                "trans_yag_g": 0.0,
+                "karbonhidrat_g": 20.9,
+                "sekerler_g": 11.0,
+                "lif_g": 1.2,
+                "protein_g": 3.4,
+                "tuz_g": 0.4
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "brownie_eti_gold",
+        "urun_adi": "Brownie Eti Gold",
+        "kaynak_dosya": "brownie_eti_gold_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1924,
+                "kcal": 461,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 28,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 18,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 51,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 36,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.77,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "burcu_rende_domates",
+        "urun_adi": "Burcu Rendelenmiş Domates",
+        "kaynak_dosya": "burcu_rende_domates_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 78,
+                "kcal": 19,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 2.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "calve_cheddar_sos",
+        "urun_adi": "Calvé Cheddar Sos",
+        "kaynak_dosya": "calve_cheddar_sos_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1353,
+                "kcal": 323,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 33,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 4.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 6.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 2.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.7,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 15,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 203,
+                    "kcal": 49
+                },
+                "yag_g": 4.9,
+                "doymus_yag_g": 0.6,
+                "karbonhidrat_g": 0.9,
+                "sekerler_g": 0.4,
+                "lif_g": 0,
+                "protein_g": 0.1,
+                "tuz_g": 0.24
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "calve_mayonez",
+        "urun_adi": "Calvé Mayonez",
+        "kaynak_dosya": "calve_mayonez_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2360,
+                "kcal": 560,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 60,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 7.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 3.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.4,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 15,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 354,
+                    "kcal": 84
+                },
+                "yag_g": 9,
+                "doymus_yag_g": 1.1,
+                "karbonhidrat_g": 0.5,
+                "sekerler_g": 0.3,
+                "protein_g": 0.1,
+                "tuz_g": 0.2
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "cappy_kayisi_icecek",
+        "urun_adi": "Cappy Kayısı İçeceği",
+        "kaynak_dosya": "cappy_kayisi_icecek_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 222,
+                "kcal": 52.3,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 12.7,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 12.7,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "porsiyon": {
+            "miktar": 250,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 555,
+                    "kcal": 131
+                },
+                "yag_g": 0,
+                "doymus_yag_g": 0,
+                "karbonhidrat_g": 32,
+                "sekerler_g": 32,
+                "protein_g": 0,
+                "tuz_g": 0
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "cipso_tube_aci_baharat",
+        "urun_adi": "Cipso Tüp Acı Baharat",
+        "kaynak_dosya": "cipso_tube_aci_baharat_cips_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2149,
+                "kcal": 514,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 61,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.8,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 25,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 537,
+                    "kcal": 129
+                },
+                "yag_g": 7.5,
+                "doymus_yag_g": 3.2,
+                "karbonhidrat_g": 15.2,
+                "sekerler_g": 0.1,
+                "lif_g": 0.5,
+                "protein_g": 1.3,
+                "tuz_g": 0.5
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "cipso_tube_paprika_cips",
+        "urun_adi": "Cipso Tüp Paprika Cips",
+        "kaynak_dosya": "cipso_tube_paprika_cips_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2110,
+                "kcal": 505,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 59,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.9,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 25,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 528,
+                    "kcal": 126
+                },
+                "yag_g": 7.5,
+                "doymus_yag_g": 3.2,
+                "karbonhidrat_g": 14.7,
+                "sekerler_g": 0.3,
+                "lif_g": 0.5,
+                "protein_g": 1.2,
+                "tuz_g": 0.5
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "coca_cola",
+        "urun_adi": "Coca-Cola",
+        "kaynak_dosya": "coca_cola_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 180,
+                "kcal": 42,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 10.6,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 10.6,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "porsiyon": {
+            "miktar": 250,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 450,
+                    "kcal": 105
+                },
+                "yag_g": 0,
+                "doymus_yag_g": 0,
+                "karbonhidrat_g": 26.5,
+                "sekerler_g": 26.5,
+                "protein_g": 0,
+                "tuz_g": 0
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kokca_acili_ketcap",
+        "urun_adi": "Kokca Acılı Ketçap",
+        "kaynak_dosya": "kokca_acili_ketcap_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 408,
+                "kcal": 97,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 23.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 16.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kokca_garnitur",
+        "urun_adi": "Kokca Garnitür",
+        "kaynak_dosya": "kokca_garnitur_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 255,
+                "kcal": 61,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 6.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.9,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kokca_haslanmis_bezelye",
+        "urun_adi": "Kokca Haşlanmış Bezelye",
+        "kaynak_dosya": "kokca_haslanmis_bezelye_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 284,
+                "kcal": 68,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 8.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 7.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kokca_kozlenmis_biber",
+        "urun_adi": "Kokca Közlenmiş Biber",
+        "kaynak_dosya": "kokca_kozlenmis_biber_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 140,
+                "kcal": 35,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 5.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kokca_kozlenmis_patlican",
+        "urun_adi": "Kokca Közlenmiş Patlıcan",
+        "kaynak_dosya": "kokca_kozlenmis_patlican_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 88,
+                "kcal": 21,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 4.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.9,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "urun_021",
+        "urun_adi": "Ürün adı henüz belirlenmedi",
+        "kaynak_dosya": null,
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1823,
+                "kcal": 433,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 5.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 68,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 7.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 9.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 2.5,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu, ürün kimliği doğrulanmalı"
+    },
+    {
+        "urun_id": "dooy_ananas_icecek",
+        "urun_adi": "Dooy Ananas İçeceği",
+        "kaynak_dosya": "dooy_ananas_icecek_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 201,
+                "kcal": 48,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 11.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 11.4,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "doritos_peynirli_cips",
+        "urun_adi": "Doritos Peynirli Cips",
+        "kaynak_dosya": "doritos_peynirli_cips_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2102,
+                "kcal": 503,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 26,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 57,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 25,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 526,
+                    "kcal": 126
+                },
+                "yag_g": 6.6,
+                "doymus_yag_g": 0.6,
+                "trans_yag_g": 0,
+                "karbonhidrat_g": 14.1,
+                "sekerler_g": 0.6,
+                "lif_g": 0.9,
+                "protein_g": 1.8,
+                "tuz_g": 0.3
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "droetker_bugday_nisastasi",
+        "urun_adi": "Dr. Oetker Buğday Nişastası",
+        "kaynak_dosya": "droetker_bugday_nisastasi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1516,
+                "kcal": 357,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 89,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.23,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "droetker_kakaolu_puding",
+        "urun_adi": "Dr. Oetker Kakaolu Puding",
+        "kaynak_dosya": "droetker_kakaolu_puding_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 539,
+                "kcal": 128,
+                "baz": "100 g hazırlanmış puding"
+            },
+            "yag": {
+                "deger": 3.6,
+                "birim": "g",
+                "baz": "100 g hazırlanmış puding"
+            },
+            "doymus_yag": {
+                "deger": 2.4,
+                "birim": "g",
+                "baz": "100 g hazırlanmış puding"
+            },
+            "karbonhidrat": {
+                "deger": 20,
+                "birim": "g",
+                "baz": "100 g hazırlanmış puding"
+            },
+            "sekerler": {
+                "deger": 16,
+                "birim": "g",
+                "baz": "100 g hazırlanmış puding"
+            },
+            "protein": {
+                "deger": 3.6,
+                "birim": "g",
+                "baz": "100 g hazırlanmış puding"
+            },
+            "tuz": {
+                "deger": 0.11,
+                "birim": "g",
+                "baz": "100 g hazırlanmış puding"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "droetker_krem_santi",
+        "urun_adi": "Dr. Oetker Krem Şanti Vanilinli",
+        "kaynak_dosya": "droetker_krem_santi_besin.jpeg",
+        "hazirlama_secenekleri": {
+            "sut_ile": {
+                "besin_degerleri": {
+                    "enerji": {
+                        "kj": 791,
+                        "kcal": 189,
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "yag": {
+                        "deger": 10,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "doymus_yag": {
+                        "deger": 8.1,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "karbonhidrat": {
+                        "deger": 21,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "sekerler": {
+                        "deger": 15,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "protein": {
+                        "deger": 3.2,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "tuz": {
+                        "deger": 0.12,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    }
+                }
+            },
+            "su_ile": {
+                "besin_degerleri": {
+                    "enerji": {
+                        "kj": 725,
+                        "kcal": 173,
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "yag": {
+                        "deger": 9.1,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "doymus_yag": {
+                        "deger": 7.8,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "karbonhidrat": {
+                        "deger": 22,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "sekerler": {
+                        "deger": 15,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "protein": {
+                        "deger": 1.0,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    },
+                    "tuz": {
+                        "deger": 0.05,
+                        "birim": "g",
+                        "baz": "100 g hazırlanmış ürün"
+                    }
+                }
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "eti_nero",
+        "urun_adi": "Eti Nero",
+        "kaynak_dosya": "eti_nero_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2038,
+                "kcal": 487,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 23,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 59,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 34,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 8.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.57,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "eti_sutlu_cikolata",
+        "urun_adi": "Eti Sütlü Çikolata",
+        "kaynak_dosya": "eti_sutlu_cikolata_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2255,
+                "kcal": 541,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 33,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 21,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 53,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 50,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 5.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.28,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "fanta",
+        "urun_adi": "Fanta",
+        "kaynak_dosya": "fanta_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 127,
+                "kcal": 30,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 7.3,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 7.3,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.02,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "porsiyon": {
+            "miktar": 250,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 318,
+                    "kcal": 75
+                },
+                "yag_g": 0,
+                "doymus_yag_g": 0,
+                "karbonhidrat_g": 18.3,
+                "sekerler_g": 18.3,
+                "protein_g": 0,
+                "tuz_g": 0.05
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "filiz_ince_uzun_makarna",
+        "urun_adi": "Filiz İnce Uzun Makarna",
+        "kaynak_dosya": "filiz_ince_uzun_makarna_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1517,
+                "kcal": 358,
+                "baz": "100 g pişmemiş makarna"
+            },
+            "yag": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "doymus_yag": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "karbonhidrat": {
+                "deger": 71.7,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "sekerler": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "lif": {
+                "deger": 3.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "protein": {
+                "deger": 11.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "tuz": {
+                "deger": 0.013,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "filiz_arpa_sehriye",
+        "urun_adi": "Filiz Arpa Şehriye",
+        "kaynak_dosya": "filiz_arpa_sehriye_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1517,
+                "kcal": 358,
+                "baz": "100 g pişmemiş makarna"
+            },
+            "yag": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "doymus_yag": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "karbonhidrat": {
+                "deger": 72.2,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "sekerler": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "lif": {
+                "deger": 3.5,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "protein": {
+                "deger": 11.0,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 g pişmemiş makarna"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "galle_kornison_tursusu",
+        "urun_adi": "Galle Kornişon Turşusu",
+        "kaynak_dosya": "galle_kornison_tursusu_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 83,
+                "kcal": 20,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "galle_salatalik_tursusu",
+        "urun_adi": "Galle Salatalık Turşusu",
+        "kaynak_dosya": "galle_salatalik_tursusu_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 61,
+                "kcal": 15,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 1.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 1.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 3.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "gong_sade",
+        "urun_adi": "Eti Gong Sade",
+        "kaynak_dosya": "gong_sade_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1908,
+                "kcal": 454,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 16,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 7.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 70,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.3,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "hasata_keltik_seker_fasulyesi",
+        "urun_adi": "Hasata Keltik Şeker Fasulyesi",
+        "kaynak_dosya": "hasata_keltik_seker_fasulyesi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1179,
+                "kcal": 282,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 28.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 2.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 31.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 20.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "mineraller": {
+            "potasyum_mg": 1153.38,
+            "kalsiyum_mg": 178.6,
+            "fosfor_mg": 421.7,
+            "magnezyum_mg": 146.53,
+            "demir_mg": 5.25,
+            "cinko_mg": 2.07,
+            "baz": "100 g"
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "hun_keciboynuzu_pekmezi",
+        "urun_adi": "Hün Keçiboynuzu Pekmezi",
+        "kaynak_dosya": "hun_keciboynuzu_pekmezi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1128,
+                "kcal": 270,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 65.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 52.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 1.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 15,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 169,
+                    "kcal": 41
+                },
+                "yag_g": 0.0,
+                "doymus_yag_g": 0.0,
+                "karbonhidrat_g": 9.9,
+                "sekerler_g": 7.9,
+                "lif_g": 0.0,
+                "protein_g": 0.2,
+                "tuz_g": 0.0
+            }
+        },
+        "etiket_kontrolu": "Lif degerleri kullanici tarafindan 0.0 g olarak duzeltildi"
+    },
+    {
+        "urun_id": "icim_ayran",
+        "urun_adi": "İçim Ayran",
+        "kaynak_dosya": "icim_ayran_besin.jpeg",
+        "net_miktar": {
+            "deger": 170,
+            "birim": "ml"
+        },
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 98,
+                "kcal": 23,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.7,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "icim_kaymaksiz_yogurt",
+        "urun_adi": "İçim Kaymaksız Yoğurt",
+        "kaynak_dosya": "icim_kaymaksiz_yogurt_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 287,
+                "kcal": 69,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 3.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 2.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 4.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 4.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "mineraller": {
+            "kalsiyum_mg": 155,
+            "baz": "100 g"
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "indomie_sebzeli_noodle",
+        "urun_adi": "Indomie Sebzeli Noodle",
+        "kaynak_dosya": "indomie_sebzeli_noodle_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 422,
+                "kcal": 101,
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "yag": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "doymus_yag": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "karbonhidrat": {
+                "deger": 12.6,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "sekerler": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "lif": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "protein": {
+                "deger": 2.2,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "tuz": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            }
+        },
+        "porsiyon": {
+            "miktar": 375,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 1583,
+                    "kcal": 379
+                },
+                "yag_g": 17,
+                "doymus_yag_g": 8,
+                "karbonhidrat_g": 47,
+                "sekerler_g": 1,
+                "lif_g": 2,
+                "protein_g": 8,
+                "tuz_g": 3
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "indomie_spesial_noodle",
+        "urun_adi": "Indomie Special Noodle",
+        "kaynak_dosya": "indomie_spesial_noodle_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 398,
+                "kcal": 97,
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "yag": {
+                "deger": 4.1,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "doymus_yag": {
+                "deger": 1.9,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "karbonhidrat": {
+                "deger": 11.9,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "lif": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "protein": {
+                "deger": 2.2,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "tuz": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            }
+        },
+        "porsiyon": {
+            "miktar": 375,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 1493,
+                    "kcal": 364
+                },
+                "yag_g": 16,
+                "doymus_yag_g": 7,
+                "karbonhidrat_g": 45,
+                "sekerler_g": 0,
+                "lif_g": 2,
+                "protein_g": 8,
+                "tuz_g": 3
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "indomie_tavuklu_noodle",
+        "urun_adi": "Indomie Tavuklu Noodle",
+        "kaynak_dosya": "indomie_tavuklu_noodle_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 350,
+                "kcal": 83,
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "yag": {
+                "deger": 3.2,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "doymus_yag": {
+                "deger": 1.4,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "karbonhidrat": {
+                "deger": 11.2,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "lif": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "protein": {
+                "deger": 2.1,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            },
+            "tuz": {
+                "deger": 0.96,
+                "birim": "g",
+                "baz": "100 g hazırlanmış ürün"
+            }
+        },
+        "porsiyon": {
+            "miktar": 370,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 1295,
+                    "kcal": 307
+                },
+                "yag_g": 12,
+                "doymus_yag_g": 5,
+                "karbonhidrat_g": 41,
+                "sekerler_g": 0,
+                "lif_g": 3,
+                "protein_g": 8,
+                "tuz_g": 4
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "ipek_pismaniye",
+        "urun_adi": "İpek Pişmaniye",
+        "kaynak_dosya": "ipek_pismaniye_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1886,
+                "kcal": 451,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 11,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 6.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 83,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 56,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 3.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "karabugday_patlagi",
+        "urun_adi": "Karabuğday Patlağı",
+        "kaynak_dosya": "karabugday_patlagi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1665.3,
+                "kcal": 398.4,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 3.64,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 1.04,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 73.98,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 9.46,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 17.43,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sodyum": {
+                "deger": 34,
+                "birim": "mg",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kemal_kukrer_nar_eksisi",
+        "urun_adi": "Kemal Kükrer Nar Ekşisi",
+        "kaynak_dosya": "kemal_kukrer_nar_eksisi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1244,
+                "kcal": 293,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 73,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 51,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kido_kakaolu_sut",
+        "urun_adi": "Kido Kakaolu Süt",
+        "kaynak_dosya": "kido_kakaolu_sut_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 242,
+                "kcal": 57,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 8.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 8.2,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 2.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "mineraller": {
+            "kalsiyum_mg": 120,
+            "baz": "100 ml"
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "kido_muzlu_sut",
+        "urun_adi": "Kido Muzlu Süt",
+        "kaynak_dosya": "kido_muzlu_sut_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 243,
+                "kcal": 58,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 8.9,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 8.7,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 2.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "mineraller": {
+            "kalsiyum_mg": 120,
+            "baz": "100 ml"
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "lays_baharat_cips",
+        "urun_adi": "Lay's Baharatlı Cips",
+        "kaynak_dosya": "lays_baharat_cips_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2157,
+                "kcal": 517,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 4.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0.12,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 52,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 2.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 4.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 25,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 539,
+                    "kcal": 129
+                },
+                "yag_g": 7.5,
+                "doymus_yag_g": 1.1,
+                "trans_yag_g": 0.03,
+                "karbonhidrat_g": 13,
+                "sekerler_g": 0.6,
+                "lif_g": 1.2,
+                "protein_g": 1.6,
+                "tuz_g": 0.3
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "lezita_pilic_nugget",
+        "urun_adi": "Lezita Piliç Nugget",
+        "kaynak_dosya": "lezita_pilic_nugget_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1042,
+                "kcal": 249,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 23,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 10,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "lifalif_yulaf_ezmesi",
+        "urun_adi": "Lifalif Yulaf Ezmesi",
+        "kaynak_dosya": "lifalif_yulaf_ezmesi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1544,
+                "kcal": 367,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 7.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 55,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 15,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 30,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 463,
+                    "kcal": 110
+                },
+                "yag_g": 2.2,
+                "doymus_yag_g": 0.5,
+                "trans_yag_g": 0,
+                "karbonhidrat_g": 17,
+                "sekerler_g": 0.5,
+                "lif_g": 3.9,
+                "protein_g": 4.5,
+                "tuz_g": 0
+            }
+        },
+        "vitaminler_ve_mineraller": {
+            "vitamin_b1": {
+                "deger": 0.50,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "potasyum": {
+                "deger": 338,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "fosfor": {
+                "deger": 335,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "magnezyum": {
+                "deger": 110,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "demir": {
+                "deger": 3.2,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "cinko": {
+                "deger": 2.5,
+                "birim": "mg",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "lipton_kiraz_sapli_slim_plus",
+        "urun_adi": "Lipton Kiraz Saplı Slim Plus",
+        "kaynak_dosya": "lipton_kiraz_sapli_slim_plus_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "deger": 1,
+                "birim": "kcal",
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Degerler kullanici tarafindan dogrulandi"
+    },
+    {
+        "urun_id": "lipton_seftali",
+        "urun_adi": "Lipton Şeftali Şekersiz",
+        "kaynak_dosya": "lipton_seftali_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 5,
+                "kcal": 1,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "porsiyon": {
+            "miktar": 250,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 12,
+                    "kcal": 3
+                },
+                "yag_g": 0,
+                "doymus_yag_g": 0,
+                "karbonhidrat_g": 0,
+                "sekerler_g": 0,
+                "protein_g": 0,
+                "tuz_g": 0.04
+            }
+        },
+        "etiket_kontrolu": "Bulanik goruntu; okunabilen degerler aktarıldı"
+    },
+    {
+        "urun_id": "luppo_kakaolu_sandvic_kek",
+        "urun_adi": "Luppo Kakaolu Sandviç Kek",
+        "kaynak_dosya": "luppo_kakaolu_sandvic_kek_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1912,
+                "kcal": 456,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 19.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 10.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 63.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 40.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "master_nut_kavrulmus_kaju",
+        "urun_adi": "Master Nut Kavrulmuş Kaju",
+        "kaynak_dosya": "master_nut_kavrulmus_kaju_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2535,
+                "kcal": 606,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 49.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 8.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 17.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 7.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 8.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 18.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "master_potato_soganli",
+        "urun_adi": "Master Potato Soğanlı",
+        "kaynak_dosya": "master_potato_soganli_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2125,
+                "kcal": 508,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 26,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 13,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 60,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 4.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "migros_portakal_ozlu_zencefilli_seker",
+        "urun_adi": "Migros Portakal Özlü Zencefilli Şeker",
+        "kaynak_dosya": "migros_portakal_ozlu_zencefilli_seker_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1655,
+                "kcal": 396,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 1.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 95,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 66,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 20,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 331,
+                    "kcal": 79
+                },
+                "yag_g": 0.3,
+                "doymus_yag_g": 0.1,
+                "karbonhidrat_g": 19.0,
+                "sekerler_g": 13.2,
+                "lif_g": 0,
+                "protein_g": 0,
+                "tuz_g": 0
+            }
+        },
+        "vitaminler_ve_mineraller": {
+            "c_vitamini": {
+                "deger": 200,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "cinko": {
+                "deger": 25,
+                "birim": "mg",
+                "baz": "100 g"
+            },
+            "magnezyum": {
+                "deger": 281.3,
+                "birim": "mg",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "mis_tereyagi",
+        "urun_adi": "Mis Tereyağı",
+        "kaynak_dosya": "mis_tereyagi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 3150,
+                "kcal": 750,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 82,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 50,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "nescafe_3u1_arada",
+        "urun_adi": "Nescafé 3'ü 1 Arada",
+        "kaynak_dosya": "nescafe_3u1_arada_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 153,
+                "kcal": 36,
+                "baz": "100 ml hazırlanmış içecek"
+            },
+            "yag": {
+                "deger": 1.0,
+                "birim": "g",
+                "baz": "100 ml hazırlanmış içecek"
+            },
+            "doymus_yag": {
+                "deger": 1.0,
+                "birim": "g",
+                "baz": "100 ml hazırlanmış içecek"
+            },
+            "karbonhidrat": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 ml hazırlanmış içecek"
+            },
+            "sekerler": {
+                "deger": 5.2,
+                "birim": "g",
+                "baz": "100 ml hazırlanmış içecek"
+            },
+            "protein": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 ml hazırlanmış içecek"
+            },
+            "tuz": {
+                "deger": 0.06,
+                "birim": "g",
+                "baz": "100 ml hazırlanmış içecek"
+            }
+        },
+        "porsiyon": {
+            "miktar": 200,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 306,
+                    "kcal": 73
+                },
+                "yag_g": 2.0,
+                "doymus_yag_g": 1.9,
+                "karbonhidrat_g": 13,
+                "sekerler_g": 10.4,
+                "protein_g": 0.9,
+                "tuz_g": 0.11
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "nimet_tereyagli_kurabiye",
+        "urun_adi": "Nimet Tereyağlı Kurabiye",
+        "kaynak_dosya": "nimet_tereyagli_kurabiye_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2245,
+                "kcal": 537,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 35.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 18.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 39.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 4.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 8.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 10.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.9,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 25,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 561,
+                    "kcal": 134
+                },
+                "yag_g": 8.9,
+                "doymus_yag_g": 4.5,
+                "karbonhidrat_g": 9.9,
+                "sekerler_g": 1.2,
+                "lif_g": 2.2,
+                "protein_g": 2.7,
+                "tuz_g": 0.2
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "nut_master_sticks",
+        "urun_adi": "Nut Master Sticks",
+        "kaynak_dosya": "nut_master_sticks_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2138,
+                "kcal": 511,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 27,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 6.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 59,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 40,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 20,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 428,
+                    "kcal": 102
+                },
+                "yag_g": 5.4,
+                "doymus_yag_g": 1.2,
+                "karbonhidrat_g": 11.8,
+                "sekerler_g": 8.0,
+                "lif_g": 0.3,
+                "protein_g": 1.4,
+                "tuz_g": 0.2
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "nutella",
+        "urun_adi": "Nutella",
+        "kaynak_dosya": "nutella_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2252,
+                "kcal": 539,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 10.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0.1,
+                "karsilastirma": "0.1 g'dan az",
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 57.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 56.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.11,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "oncu_aci_biber_salcasi",
+        "urun_adi": "Öncü Acı Biber Salçası",
+        "kaynak_dosya": "oncu_aci_biber_salcasi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 502,
+                "kcal": 119,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 27.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 13.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 6.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "ozmo_hoppo_cikolatali",
+        "urun_adi": "Ozmo Hoppo Çikolatalı",
+        "kaynak_dosya": "ozmo_hoppo_cikolatali_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2143,
+                "kcal": 512,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 26,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 16,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 62,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 38,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.67,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 40,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 857,
+                    "kcal": 205
+                },
+                "yag_g": 10,
+                "doymus_yag_g": 6.2,
+                "trans_yag_g": 0,
+                "karbonhidrat_g": 25,
+                "sekerler_g": 15,
+                "lif_g": 0.9,
+                "protein_g": 2.9,
+                "tuz_g": 0.27
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "piyale_boncuk_makarna",
+        "urun_adi": "Piyale Boncuk Makarna",
+        "kaynak_dosya": "piyale_boncuk_makarna_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1496,
+                "kcal": 358,
+                "baz": "100 g pismemis makarna"
+            },
+            "yag": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "doymus_yag": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "karbonhidrat": {
+                "deger": 75.0,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "sekerler": {
+                "deger": 2.2,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "lif": {
+                "deger": 2.9,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "protein": {
+                "deger": 11.0,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "piyale_domates_corba",
+        "urun_adi": "Piyale Domates Çorbası",
+        "kaynak_dosya": "piyale_domates_corba_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1179,
+                "kcal": 282,
+                "baz": "100 g toz urun"
+            },
+            "yag": {
+                "deger": 1.8,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            },
+            "doymus_yag": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            },
+            "karbonhidrat": {
+                "deger": 60,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            },
+            "sekerler": {
+                "deger": 7,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            },
+            "lif": {
+                "deger": 3,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            },
+            "protein": {
+                "deger": 5.4,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            },
+            "tuz": {
+                "deger": 7.8,
+                "birim": "g",
+                "baz": "100 g toz urun"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "piyale_ince_uzun_makarna",
+        "urun_adi": "Piyale İnce Uzun Makarna",
+        "kaynak_dosya": "piyale_ince_uzun_makarna_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1496,
+                "kcal": 358,
+                "baz": "100 g pismemis makarna"
+            },
+            "yag": {
+                "deger": 1.5,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "doymus_yag": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "karbonhidrat": {
+                "deger": 75.0,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "sekerler": {
+                "deger": 2.2,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "lif": {
+                "deger": 2.9,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "protein": {
+                "deger": 11.0,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g pismemis makarna"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "popcorn",
+        "urun_adi": "Popcorn",
+        "kaynak_dosya": "popcorn_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1800.12,
+                "kcal": 430.65,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 14.07,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 2.92,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 61.29,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 12.69,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 8.37,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.25,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "popkek_cikolatali",
+        "urun_adi": "Popkek Çikolatalı",
+        "kaynak_dosya": "popkek_cikolatali_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1807,
+                "kcal": 432,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 21,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 12,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 57,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 37,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.78,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Enerji satiri kismen yansimali; deger kontrol edilmeli"
+    },
+    {
+        "urun_id": "popkek_limonlu",
+        "urun_adi": "Popkek Limonlu",
+        "kaynak_dosya": "popkek_limonlu_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1822,
+                "kcal": 435,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 20,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 11,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 60,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 39,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.89,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "ruffles_ketcap_cips",
+        "urun_adi": "Ruffles Ketçap Cips",
+        "kaynak_dosya": "ruffles_ketcap_cips_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2153,
+                "kcal": 516,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 4.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0.12,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 53,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 3.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 4.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "porsiyon": {
+            "miktar": 25,
+            "birim": "g",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 538,
+                    "kcal": 129
+                },
+                "yag_g": 7.5,
+                "doymus_yag_g": 1.1,
+                "trans_yag_g": 0.03,
+                "karbonhidrat_g": 13,
+                "sekerler_g": 0.8,
+                "lif_g": 1.1,
+                "protein_g": 1.7,
+                "tuz_g": 0.3
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "sprite_gazoz",
+        "urun_adi": "Sprite Gazoz",
+        "kaynak_dosya": "sprite_gazoz_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 56,
+                "kcal": 13,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 3.1,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 3.1,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "porsiyon": {
+            "miktar": 250,
+            "birim": "ml",
+            "besin_degerleri": {
+                "enerji": {
+                    "kj": 140,
+                    "kcal": 33
+                },
+                "yag_g": 0,
+                "doymus_yag_g": 0,
+                "karbonhidrat_g": 7.8,
+                "sekerler_g": 7.8,
+                "protein_g": 0.9,
+                "tuz_g": 0.03
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "superfresh_manti",
+        "urun_adi": "SuperFresh Mantı",
+        "kaynak_dosya": "superfresh_manti_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1264,
+                "kcal": 302,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 2.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 1.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 60,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 33,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 9.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "net_miktar": {
+            "deger": 400,
+            "birim": "g"
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "tambol_antep_fistikli_cikolata",
+        "urun_adi": "Tambol Antep Fıstıklı Krokanlı Dolgulu Sütlü Çikolata",
+        "kaynak_dosya": "tambol_antep_fistikli_cikolata_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2364,
+                "kcal": 568,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 38.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 18.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 44.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 42.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 10.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.40,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "tarim_kredi_cilekli_yogurt",
+        "urun_adi": "Tarım Kredi Çilekli Yoğurt",
+        "kaynak_dosya": "tarim_kredi_cilekli_yogurt_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 375,
+                "kcal": 89,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 2.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 1.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 14.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 10.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "net_miktar": {
+            "deger": 500,
+            "birim": "g"
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "tarim_kredi_findikli_gofret",
+        "urun_adi": "Tarım Kredi Fındıklı Kremalı Gofret",
+        "kaynak_dosya": "tarim_kredi_findikli_gofret_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2132,
+                "kcal": 510,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 25,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 15,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 67,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Etikette gorunen degerler aktarildi; seker, lif, protein ve tuz degerleri goruntude yer almiyor"
+    },
+    {
+        "urun_id": "tarim_kredi_kagit_helva",
+        "urun_adi": "Tarım Kredi Kağıt Helva",
+        "kaynak_dosya": "tarim_kredi_kagit_helva_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1582,
+                "kcal": 378,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 86,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 57,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 3.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "tarim_kredi_kuru_kayisi",
+        "urun_adi": "Tarım Kredi Kuru Kayısı",
+        "kaynak_dosya": "tarim_kredi_kuru_kayisi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1205,
+                "kcal": 285,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 0.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 63,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 36,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 3.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "tarim_kredi_tuzlu_kavrulmus_antep_fistigi",
+        "urun_adi": "Tarım Kredi Tuzlu Kavrulmuş Antep Fıstığı",
+        "kaynak_dosya": "tarim_kredi_tuzlu_kavrulmus_antep_fistigi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2472,
+                "kcal": 595,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 45,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 25,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 10,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 22,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "tat_barbunya",
+        "urun_adi": "Tat Barbunya",
+        "kaynak_dosya": "tat_barbunya_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1234,
+                "kcal": 295,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 2.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 84,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 7.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 30,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 20.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.05,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "tat_yesil_mercimek",
+        "urun_adi": "Tat Yeşil Mercimek",
+        "kaynak_dosya": "tat_yesil_mercimek_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1297,
+                "kcal": 308,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 1.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 63.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 24,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 22.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.05,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "ulker_cikolata_findik_ruyasi",
+        "urun_adi": "Ülker Sütlü Çikolata Fındık Rüyası",
+        "kaynak_dosya": "ulker_cikolata_findik_ruyasi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2347,
+                "kcal": 561,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 36,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 14,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 50,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 49,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 3.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 8.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.28,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "ulker_cikolatali_gofret_besin",
+        "urun_adi": "Ülker Çikolatalı Gofret",
+        "kaynak_dosya": "ulker_cikolatali_gofret_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 207,
+                "kcal": 49,
+                "baz": "1 paket (36 g)"
+            },
+            "yag": {
+                "deger": 14,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 52,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 32,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.21,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "ulker_cokokrem_besin",
+        "urun_adi": "Ülker Çokokrem",
+        "kaynak_dosya": "ulker_cokokrem__besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2264,
+                "kcal": 541,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 8.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 62,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 60,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "ulker_rulokat_besin",
+        "urun_adi": "Ülker Rulokat",
+        "kaynak_dosya": "ulker_rulokat_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2184,
+                "kcal": 522,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 26,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 12,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 68,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 54,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.44,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "uno_kruvasan",
+        "urun_adi": "UNO Kruvasan",
+        "kaynak_dosya": "uno_kruvasan_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1792,
+                "kcal": 428,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 20.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 11.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 53.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 14.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 8.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "vera_aycicek_yagi_besin",
+        "urun_adi": "Vera Ayçiçek Yağı",
+        "kaynak_dosya": "vera_aycicek_yagi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 3367,
+                "kcal": 819,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 91,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 10,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tekli_doymamis_yag": {
+                "deger": 25,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "coklu_doymamis_yag": {
+                "deger": 56,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "wafer_master_rolls_besin",
+        "urun_adi": "Wafer Master Rolls",
+        "kaynak_dosya": "wafer_master_rolls_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2044,
+                "kcal": 487,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 21,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 10.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 69.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 38.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": null,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "yorumce_koftelik_bulgur_besin",
+        "urun_adi": "Yöremce Köftelik Bulgur",
+        "kaynak_dosya": "yorumce_koftelik_bulgur_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 1452,
+                "kcal": 343,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 76,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 3.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 8.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 12,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Görselden okundu"
+    },
+    {
+        "urun_id": "sana_bitkisel_yagli_kremsos",
+        "urun_adi": "Sana Bitkisel Yağlı Kremsos",
+        "kaynak_dosya": "sana_bitkisel_yagli_kremsos_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 847,
+                "kcal": 205,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 20,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 11,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "coklu_doymamis_yag": {
+                "deger": 2,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 2.3,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 1.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.2,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "torku_labne",
+        "urun_adi": "Torku Labne",
+        "kaynak_dosya": "torku_labne_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 765,
+                "kcal": 185,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 17,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 11,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 3.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 3.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.85,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "oncu_domates_salcasi",
+        "urun_adi": "Öncü Domates Salçası",
+        "kaynak_dosya": "oncu_domates_salcasi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 526,
+                "kcal": 125,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 1.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 26,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 15,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 5.1,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 5.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.7,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "pinar_sut",
+        "urun_adi": "Pınar Süt",
+        "kaynak_dosya": "pinar_sut_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 170,
+                "kcal": 40,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 1.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 4.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 4.8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 3.0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "kalsiyum": {
+                "deger": 125,
+                "birim": "mg",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "sauchef_aci_sarimsak_sos",
+        "urun_adi": "Sauchef Acı Sarımsak Sos",
+        "kaynak_dosya": "sauchef_aci_sarimsak_sos_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 710,
+                "kcal": 169,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 8.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 22.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 8.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.8,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 1.8,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "cokca_ranch_sos",
+        "urun_adi": "Coca-Cola Ranch Sos",
+        "kaynak_dosya": "cokca_ranch_sos_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 713,
+                "kcal": 170,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 53.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 4.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 4.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 1.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 0.7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.9,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu; enerji degeri tekrar kontrol edilmeli"
+    },
+    {
+        "urun_id": "saklikoy_sutlu_kremali_biskuvi",
+        "urun_adi": "Saklıköy Sütlü Kremalı Bisküvi",
+        "kaynak_dosya": "saklikoy_sutlu_kremali_biskuvi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kcal": 136,
+                "baz": "30 g"
+            },
+            "yag": {
+                "deger": 6.6,
+                "birim": "g",
+                "baz": "30 g"
+            },
+            "doymus_yag": {
+                "deger": 3.2,
+                "birim": "g",
+                "baz": "30 g"
+            },
+            "karbonhidrat": {
+                "deger": 19,
+                "birim": "g",
+                "baz": "30 g"
+            },
+            "sekerler": {
+                "deger": 8.7,
+                "birim": "g",
+                "baz": "30 g"
+            },
+            "lif": {
+                "deger": 1,
+                "birim": "g",
+                "baz": "30 g"
+            },
+            "protein": {
+                "deger": 1.3,
+                "birim": "g",
+                "baz": "30 g"
+            },
+            "tuz": {
+                "deger": 0.26,
+                "birim": "g",
+                "baz": "30 g"
+            }
+        },
+        "etiket_kontrolu": "30 g porsiyon degerleri gorselden okundu"
+    },
+    {
+        "urun_id": "aoc_kakaolu_fistik_kremasi",
+        "urun_adi": "A.O.Ç. Kakaolu Fıstık Kreması",
+        "kaynak_dosya": "aoc_kakaolu_fistik_kremasi_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2245,
+                "kcal": 536,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 30.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 7,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "trans_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 54.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 47,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 6.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.01,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "bonte_sutlu",
+        "urun_adi": "Bonte Sütlü Çikolata",
+        "kaynak_dosya": "bonte_sutlu_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2215.5,
+                "kcal": 530,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 28.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 16.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 59.5,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 40.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 1.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 7.6,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Gorselden okundu"
+    },
+    {
+        "urun_id": "beypazari_karadut_frenk_uzumu",
+        "urun_adi": "Beypazarı Karadut Frenk Üzümü",
+        "kaynak_dosya": "beypazari_karadut_frenk_uzumu_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 136,
+                "kcal": 32,
+                "baz": "100 ml"
+            },
+            "yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "doymus_yag": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "karbonhidrat": {
+                "deger": 8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "sekerler": {
+                "deger": 8,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "protein": {
+                "deger": 0,
+                "birim": "g",
+                "baz": "100 ml"
+            },
+            "tuz": {
+                "deger": 0.6,
+                "birim": "g",
+                "baz": "100 ml"
+            }
+        },
+        "etiket_kontrolu": "Kullanici tarafindan dogrulandi"
+    },
+    {
+        "urun_id": "gofrik_cikolata",
+        "urun_adi": "Gofrik Çikolata",
+        "kaynak_dosya": "gofrik_cikolata_besin.jpeg",
+        "besin_degerleri": {
+            "enerji": {
+                "kj": 2285,
+                "kcal": 547,
+                "baz": "100 g"
+            },
+            "yag": {
+                "deger": 33.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "doymus_yag": {
+                "deger": 15.0,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "karbonhidrat": {
+                "deger": 50.2,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "sekerler": {
+                "deger": 36.3,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "lif": {
+                "deger": 2.4,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "protein": {
+                "deger": 10.9,
+                "birim": "g",
+                "baz": "100 g"
+            },
+            "tuz": {
+                "deger": 0.4,
+                "birim": "g",
+                "baz": "100 g"
+            }
+        },
+        "etiket_kontrolu": "Kullanici tarafindan dogrulandi"
+    }
+]
