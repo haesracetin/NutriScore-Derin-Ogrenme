@@ -1,0 +1,4 @@
+model,zeroshot_tr,sft_s0_tr,yalniz_sft_dogru,yalniz_zeroshot_dogru,p_tek_yonlu,sft_tr,sft_off,fark,fark_GA95,H3b,p_holm,H3a,H3
+qwen,45.7,78.0,60,7,6.640184116533248e-12,79.5,98.6,-19.2,"[-25.2, -13.6]",False,1.9920552349599743e-11,True,False
+gemma,37.8,62.8,54,13,2.232917340091165e-07,62.5,90.7,-28.2,"[-36.6, -19.9]",False,2.232917340091165e-07,True,False
+qwen08,47.0,72.0,50,9,2.6324160511126404e-08,70.3,96.7,-26.4,"[-33.1, -20.0]",False,5.264832102225281e-08,True,False

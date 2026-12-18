@@ -1,0 +1,6 @@
+model,karsilastirma,fark_puan,p_tek_yonlu,n
+qwen,ours - sft,-4.07,0.999,164
+gemma,ours - sft,-0.61,0.6555,164
+gemma,os2 - sft,-0.91,0.7115,164
+qwen08,ours - sft,0.2,0.4625,164
+qwen08,os2 - sft,1.83,0.1434,164
