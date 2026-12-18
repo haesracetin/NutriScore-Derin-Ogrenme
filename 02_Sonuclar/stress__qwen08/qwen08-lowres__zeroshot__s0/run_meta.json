@@ -1,0 +1,26 @@
+{
+  "run": {
+    "model": "qwen08-lowres",
+    "mode": "zeroshot",
+    "seed": 0
+  },
+  "stress": {
+    "MAX_SIDE": 512,
+    "JPEG_QUALITY": 50
+  },
+  "adapter": null,
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "env": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.1",
+    "peft": "0.21.2",
+    "datasets": "5.1.0",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "gpu_mem_gb": 85.1
+  },
+  "bundle_version": 1,
+  "predict_minutes": 4.0,
+  "total_minutes": 4.0,
+  "peak_gb": 2.3
+}
