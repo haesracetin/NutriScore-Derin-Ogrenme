@@ -1,0 +1,52 @@
+{
+  "train": {
+    "batch": 4,
+    "grad_accum": 2,
+    "grad_checkpointing": false,
+    "steps": 384,
+    "train_minutes": 9.2,
+    "peak_gb": 34.2,
+    "answer_not_found": 0,
+    "oom_skipped": 0
+  },
+  "n_train": 3070,
+  "n_dist": 475,
+  "cfg": {
+    "QWEN_ID": "Qwen/Qwen3.5-2B",
+    "GEMMA_ID": "google/gemma-4-E2B-it",
+    "QWEN_SMALL_ID": "Qwen/Qwen3.5-0.8B",
+    "LAYOUTLM_OFF_ID": "openfoodfacts/nutrition-extractor",
+    "LAYOUTLM_BASE_ID": "microsoft/layoutlmv3-large",
+    "MAX_SIDE": 1024,
+    "MAX_NEW_TOKENS": 320,
+    "LAMBDA": 3.0,
+    "LORA_R": 16,
+    "LORA_ALPHA": 32,
+    "LORA_DROPOUT": 0.05,
+    "BATCH": 4,
+    "EFFECTIVE_BATCH": 8,
+    "EPOCHS": 1,
+    "LR": 0.0002,
+    "WARMUP_RATIO": 0.03,
+    "MAX_GRAD_NORM": 1.0,
+    "GEN_BATCH": 16,
+    "NUM_WORKERS": 4,
+    "LM_BATCH": 8,
+    "LAYOUTLM_EPOCHS": 5,
+    "LAYOUTLM_LR": 3e-05,
+    "SAVE_LAYOUTLM_WEIGHTS": false,
+    "VAL_PRED_N": 0,
+    "COPY_TO_DRIVE": false,
+    "TRAIN_SUBSET": null,
+    "TEST_SUBSET": null
+  },
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "peft": "0.21.2",
+    "datasets": "5.1.0",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "gpu_mem_gb": 42.4
+  }
+}
