@@ -1,0 +1,6 @@
+Her satır bir ürünün bir alanıdır. images/ klasöründeki fotoğrafa bakın (100 g / 100 ml sütunu).
+- label_value doğruysa corrected_value BOŞ kalır.
+- Yanlışsa doğru sayıyı yazın (enerji kJ/kcal, diğerleri gram; mg ise grama çevirin).
+- Alan etikette yoksa DELETE yazın.
+- kontrol_et=1 olan satırlara özellikle dikkat edin, ama ürünün bütün satırlarına bakın.
+Bitince dosyayı verified_isminiz.csv adıyla kaydedin ve 00 notebook'unun B bölümüne yükleyin.
