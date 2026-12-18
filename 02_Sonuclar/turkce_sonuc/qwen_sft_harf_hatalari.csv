@@ -1,0 +1,37 @@
+id,gold_grade,pred_grade,flip_decisive_fields,urun,etiket_notu
+tr-e006,e,,,Birye Sütlü Mahlepli Kurabiye,FIX energy: 564 is kcal (kJ yok) -> kcal=564 barcode=8683086851142
+tr-e009,e,d,sugars_100g,Biscolata Stix,OK barcode=8691707140193 serving40g: kj926 kcal223 fat13.6 sat8.3 carb20.9 sug11
+tr-e011,e,c,,Brownie Eti Gold,OK barcode=8690526069920
+tr-e029,c,d,saturated_fat_100g,Dr. Oetker Kakaolu Puding,OK basis=hazırlanmış puding (100 g)
+tr-e031,e,d,sugars_100g,Eti Nero,OK barcode=8690526723181
+tr-e038,e,a,,Gofrik Çikolata,"OK (bulanık, döndürülmüş; enerji-makro tutarlı) barcode=8699270013418 quality=dü"
+tr-e042,c,b,energy_kj_100g,İçim Ayran,"OK barcode=8692971423371 cat=ayran(beverage, süt içeceği)"
+tr-e045,c,d,,Indomie Special Noodle,OK basis=hazırlanmış serving(375g): kj1493 kcal364 fat16 sat7 carb45 sug0 fib2 p
+tr-e054,a,e,,Lifalif Yulaf Ezmesi,OK serving30g: kj463 kcal110 fat2.2 sat0.5 carb17 sug0.5 fib3.9 prot4.5 salt0
+tr-e063,d,e,,Nescafé 3'ü 1 Arada,FIX fib=0.4 prot=0.1 (JSON'da protein 0.4 = aslında lif) basis=hazırlanmış 100 m
+tr-e064,d,e,sugars_100g,Nimet Tereyağlı Kurabiye,OK barcode=8699118027690 serving25g: kj561 kcal134 fat8.9 sat4.5 carb9.9 sug1.2 
+tr-e078,e,c,,Saklıköy Sütlü Kremalı Bisküvi,FIX JSON yalnızca porsiyon değerlerini almış ve lif/protein kaymış. 100 g: kcal4
+tr-e080,d,c,salt_100g,Sauchef Acı Sarımsak Sos,FIX fat=8.8 (JSON 8.2) salt=1.78 barcode=8681925401916
+tr-e082,c,e,,SuperFresh Mantı,FIX sug=3.3 (JSON 33 yanlış) barcode=8690612506087 cat=mantı (dana kıyma %2; kır
+tr-e084,c,d,saturated_fat_100g,Tarım Kredi Çilekli Yoğurt,OK cat=yoğurt (meyveli) fvl=9 (çilek sosu %15 içinde %60 çilek)
+tr-e088,c,e,,Tarım Kredi Tuzlu Kavrulmuş Antep Fıstığı,OK cat=fat_oil_nuts(antep fıstığı)
+tr-e089,a,c,sugars_100g,Tat Barbunya,"OK (çok ürünlü tablo, ilk sütun Barbunya) barcode=8692173400682 cat=kuru baklagi"
+tr-e091,d,c,saturated_fat_100g,Torku Labne,OK* tuz 0.85 (bulanık; 0.95 de olabilir) barcode=8680181000796 cat=cheese(labne)
+tr-e092,e,c,"saturated_fat_100g,sugars_100g",Ülker Sütlü Çikolata Fındık Rüyası,FIX kJ kaldırıldı (etikette yalnızca kcal; 2347 JSON'da hesaplanmış) serving25g:
+tr-e093,e,b,,Ülker Çikolatalı Gofret,FIX JSON 36 g paket ile 100 g değerlerini karıştırmış. 100 g: kcal576 fat38 sat1
+tr-e094,e,d,sugars_100g,Ülker Çokokrem,FIX kJ kaldırıldı (yalnızca kcal) barcode=8690504121541 serving20g: kcal108 fat6
+tr-e095,e,a,,Ülker Rulokat,FIX kJ kaldırıldı (yalnızca kcal) barcode=8690766086473 serving40g: kcal209 fat1
+tr-e100,d,c,saturated_fat_100g,Arıcı Tost Peyniri,
+tr-e101,b,c,energy_kj_100g,Ateşoğlu Yoğurt,
+tr-e112,e,,saturated_fat_100g,Eti Puf Kakaolu,
+tr-e116,e,c,sugars_100g,Kent Çikolata Sosu,
+tr-e120,b,e,energy_kj_100g,Lipton Adaçayı,
+tr-e124,b,,salt_100g,Lipton Ihlamur Çayı,
+tr-p07,c,d,fat_100g,Yudum Egemden Natürel Sızma Zeytinyağı,P07 img=t027 basis=100 ml: kj3367 kcal819 fat91 sat15 carb0 sug0 prot0 salt0 | s
+tr-p16,c,,,Migros Piliç Jambon,P16 img=t069 100g: kj360 kcal85 fat1.0 sat0.2 carb5.0 sug0 prot14.0 salt1.7 | se
+tr-p18,e,c,sugars_100g,Cappy Limonata,P18 img=t077 basis=100 ml: kj236 kcal55.4 fat0 sat0 carb13.4 sug13.4 prot0 salt0
+tr-p22,d,e,energy_kj_100g,Pepsi Kola,P22 img=t097 basis=100 ml: kj78 kcal18 fat0 sat0 carb4.6 sug4.6 fib0 prot0 salt0
+tr-s12,e,d,sugars_100g,Eti Nero,
+tr-s13,e,d,"sugars_100g,fiber_100g",Eti Browni Classic,iki değer sütunu var
+tr-s24,e,,"fat_100g,saturated_fat_100g",Migros Soya Sosu,tablo düz metin satırı
+tr-s30,e,d,energy_kj_100g,Osmanoğlu Kıbrıs Tatlısı,"başlık ""kcal - kj"" ve değerler kcal önce (327-1368)"
