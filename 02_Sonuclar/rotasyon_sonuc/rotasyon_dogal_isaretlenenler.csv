@@ -1,0 +1,10 @@
+model,id,yon,duzeltmesiz_dogru,duzeltmeli_dogru
+qwen,tr-e009,90,0,1
+qwen,tr-y020,90,1,1
+qwen,tr-y089,270,1,1
+qwen08,tr-e009,90,1,1
+qwen08,tr-y020,90,0,1
+qwen08,tr-y089,270,1,1
+gemma,tr-e009,90,1,1
+gemma,tr-y020,90,0,0
+gemma,tr-y089,270,0,1
