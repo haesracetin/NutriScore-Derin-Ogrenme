@@ -1,0 +1,32 @@
+{
+ "NutriCNN|off+tr": {
+  "params_m": 1.88,
+  "ms_per_img": 0.35,
+  "train_minutes": 3.8,
+  "tr_val_acc": 0.8107
+ },
+ "ResNet50|off+tr": {
+  "params_m": 23.52,
+  "ms_per_img": 0.54,
+  "train_minutes": 1.2,
+  "tr_val_acc": 0.6911
+ },
+ "EfficientNetV2-S|off+tr": {
+  "params_m": 20.18,
+  "ms_per_img": 1.04,
+  "train_minutes": 1.9,
+  "tr_val_acc": 0.8643
+ },
+ "ViT-B/16|off+tr": {
+  "params_m": 85.8,
+  "ms_per_img": 0.43,
+  "train_minutes": 0.7,
+  "tr_val_acc": 0.8661
+ },
+ "NutriCNN|off": {
+  "params_m": 1.88,
+  "ms_per_img": 0.35,
+  "train_minutes": 3.3,
+  "tr_val_acc": 0.7321
+ }
+}

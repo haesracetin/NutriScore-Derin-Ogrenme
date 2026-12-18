@@ -1,0 +1,17 @@
+{
+  "arch": "ViT-B/16",
+  "variant": "off+tr",
+  "size": 320,
+  "tau": 0.88,
+  "n_classes": 4,
+  "tr_train_buckets": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tr_val_acc": 0.8660714285714286,
+  "created": "Mon Oct 26 10:32:59 2026",
+  "quick": false
+}
